@@ -30,7 +30,7 @@ grok-kit research "What changed in the Grok API?" # answer + citation URLs
 grok-kit serve                                    # Grok as MCP tools over stdio
 ```
 
-Every command has `--dry-run`, which prints the exact request body and needs no key. 92 tests run offline; CI covers Python 3.9–3.13, builds the wheel, installs it in a clean venv, and handshakes the MCP server.
+Every command has `--dry-run`, which prints the exact request body and needs no key. 93 tests run offline; CI covers Python 3.9–3.13, builds the wheel, installs it in a clean venv, and handshakes the MCP server.
 
 <sub>Built for **Grok for Builders** — the goal is the boring part done right: exit codes, retry policy, and what happens when the key is missing.</sub>
 
