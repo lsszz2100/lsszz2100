@@ -13,7 +13,7 @@
 ![Telegram](https://img.shields.io/badge/Telegram-3%2C899-229ed9?style=flat-square)
 
 [![grok-builders-kit](https://img.shields.io/badge/%E2%9C%A6_grok--builders--kit-Grok_API_toolkit-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/grok-builders-kit)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-93%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-95%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
@@ -38,8 +38,8 @@ Every command has `--dry-run`, which prints the exact request body and needs no 
 
 | Repository | ★ | What it is |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 93 | Practical AI-era security curriculum: 75 sections, 492 files, and a browser terminal CTF wargame with 3,500 challenges. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 73 | Desktop studio for producing short-form video at scale — scene timing, subtitles, BGM, and batch export. |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 95 | Practical AI-era security curriculum: 75 sections, 492 files, and a browser terminal CTF wargame with 3,500 challenges. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 74 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Study guide and practice set for the Claude architect certification. |
