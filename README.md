@@ -53,6 +53,7 @@ Every command has `--dry-run`, which prints the exact request body and needs no 
 | --- | --- |
 | **58** Android apps on Google Play | Built, published, and maintained end to end — Flutter, Kotlin, and Godot titles, with AdMob monetisation and store listing work done in-house. |
 | **3,899** Telegram subscribers | [@aiinnovationstudio](https://t.me/aiinnovationstudio), a daily AI tooling and open-source channel. |
+| **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — AI explained in one minute per video, in Korean, for everyone from primary school to retirees. |
 | **165K** weekly LinkedIn impressions | Writing on AI-assisted development for a practitioner audience ([in/soulai](https://www.linkedin.com/in/soulai/)). |
 | **8** technical books | Published on WikiDocs — *GPT & Codex 100*, *Claude 100*, and companion volumes on shorts production and app building. |
 
@@ -77,6 +78,6 @@ I teach programming, IT, and admissions preparation — 13 years in classrooms a
 
 ## Elsewhere
 
-[Website](https://vibecodingschool.cloud) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+[Website](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
 
 <sub>Open to collaboration on developer education, AI tooling, and Korean-language technical content. The fastest way to reach me is a GitHub issue on any repository above.</sub>
