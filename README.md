@@ -2,7 +2,7 @@
 
 # Sangseon Lee
 
-**AI & programming instructor · technical author · builder of small, useful tools**
+**AI Security, AI Vibe Coding, and AI Automation instructor · technical author · builder of small, useful tools**
 
 <sub>13 years teaching programming and IT · 58 Android apps published on Google Play · 8 technical books · 3,899-person Telegram community</sub>
 
