@@ -6,44 +6,54 @@
 
 <sub>13 years teaching programming and IT · 58 Android apps published on Google Play · 8 technical books · 3,899-person Telegram community</sub>
 
-![Public repositories](https://img.shields.io/badge/public_repos-28-1f6feb?style=flat-square)
-![Stars](https://img.shields.io/badge/stars-400%2B-1f6feb?style=flat-square)
+![Public repositories](https://img.shields.io/badge/public_repos-42-1f6feb?style=flat-square)
+![Stars](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-58_apps-34a853?style=flat-square)
 ![WikiDocs](https://img.shields.io/badge/WikiDocs-8_books-ff7b00?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram-3%2C899-229ed9?style=flat-square)
 
+[![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 [![grok-builders-kit](https://img.shields.io/badge/%E2%9C%A6_grok--builders--kit-Grok_API_toolkit-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/grok-builders-kit)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-95%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
 ---
 
-## Currently building for Grok
+## New · December 2026
 
-**[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** — a zero-dependency Python toolkit for the Grok API.
-Responses API and SSE streaming, JSON Schemas enforced by the API instead of parsed out of prose, live `web_search` / `x_search` tools, retries that respect `Retry-After`, a `grok-kit` CLI, and an MCP server any agent can call.
+**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — does your Agent Skill actually trigger?
+The agent only sees a skill's `name` and `description` at startup, so the description does all the work.
+`skilltrigger` runs labelled queries through your agent, counts how often the skill was invoked, and
+reports a trigger rate plus PASS/FAIL per query — the evaluation loop from the Agent Skills docs, in
+one stdlib-only file. Bundle includes an offline demo agent and a worked `weekly-report` skill.
 
 ```bash
-grok-kit review src/app.py --focus concurrency   # structured findings, CI-parseable
-grok-kit research "What changed in the Grok API?" # answer + citation URLs
-grok-kit serve                                    # Grok as MCP tools over stdio
+pipx install git+https://github.com/lsszz2100/skilltrigger
+skilltrigger my-skill --json --fail-under 0.9
 ```
 
-Every command has `--dry-run`, which prints the exact request body and needs no key. 93 tests run offline; CI covers Python 3.9–3.13, builds the wheel, installs it in a clean venv, and handshakes the MCP server.
+| Fresh release | What it does |
+| --- | --- |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 38 tests, CI on Python 3.9–3.13. |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes for credential patterns and personal data before you publish — without printing the matched value. |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | Token usage report for Claude Code and Codex CLI from local logs only. |
+| **[autolog](https://github.com/lsszz2100/autolog)** | Korean blog writing assistant for Windows: AI drafts, cover thumbnails, scheduled publishing. |
+| **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | Korean course on disk: 17 chapters from install to context engineering, with quizzes and a playground. |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Zero-dependency Python toolkit for the Grok API: streaming, schema-guaranteed JSON, search tools, CLI, MCP server. |
 
-<sub>Built for **Grok for Builders** — the goal is the boring part done right: exit codes, retry policy, and what happens when the key is missing.</sub>
+<sub>Every tool ships with English, Korean, Japanese and Simplified Chinese documentation.</sub>
 
 ## Featured open source
 
 | Repository | ★ | What it is |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 95 | Practical AI-era security curriculum: 75 sections, 492 files, and a browser terminal CTF wargame with 3,500 challenges. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 74 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | Practical AI-era security curriculum: 75 sections, 522 chapters, and a browser terminal CTF wargame with 4,270 challenges. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Study guide and practice set for the Claude architect certification. |
-| **[gyeol](https://github.com/lsszz2100/gyeol)** | 23 | AI presentation studio for Korean decks — researched slides, speaker scripts, 216 themes, PPTX/PDF/HTML/MP4 export. |
+| **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | AI presentation studio for Korean decks — researched slides, speaker scripts, 216 themes, PPTX/PDF/HTML/MP4 export. |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI browser: page reading, summarisation, and side-by-side answers. |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | Automation recipes for n8n, written for non-developers. |
 
@@ -63,6 +73,7 @@ I teach programming, IT, and admissions preparation — 13 years in classrooms a
 
 - **Claude Code master class** — 17 chapters, quizzes, a playground, and a certificate path ([repo](https://github.com/lsszz2100/claude-code-master-class))
 - **AI security** — VibeHacking, used as lecture material and as a wargame ([repo](https://github.com/lsszz2100/VibeHacking))
+- **Agent Skills** — skilltrigger, the eval harness I use before shipping a skill ([repo](https://github.com/lsszz2100/skilltrigger))
 - **Courses and books** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
 
 ## Stack
