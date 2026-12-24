@@ -4,17 +4,20 @@
 
 **AI Security, AI Vibe Coding, and AI Automation instructor · technical author · builder of small, useful tools**
 
-<sub>13 years teaching programming and IT · 58 Android apps published on Google Play · 8 technical books · 3,899-person Telegram community</sub>
+<sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy courses · 8 technical books · 4,100-person Telegram community</sub>
 
-![Public repositories](https://img.shields.io/badge/public_repos-42-1f6feb?style=flat-square)
+![Public repositories](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
 ![Stars](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
-![Google Play](https://img.shields.io/badge/Google_Play-58_apps-34a853?style=flat-square)
-![WikiDocs](https://img.shields.io/badge/WikiDocs-8_books-ff7b00?style=flat-square)
-![Telegram](https://img.shields.io/badge/Telegram-3%2C899-229ed9?style=flat-square)
+![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
+![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
+![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
 
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
+
+[![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
 [![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
 [![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
-[![grok-builders-kit](https://img.shields.io/badge/%E2%9C%A6_grok--builders--kit-Grok_API_toolkit-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/grok-builders-kit)
 
 </div>
 
@@ -22,19 +25,20 @@
 
 ## New · December 2026
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — does your Agent Skill actually trigger?
-The agent only sees a skill's `name` and `description` at startup, so the description does all the work.
-`skilltrigger` runs labelled queries through your agent, counts how often the skill was invoked, and
-reports a trigger rate plus PASS/FAIL per query — the evaluation loop from the Agent Skills docs, in
-one stdlib-only file. Bundle includes an offline demo agent and a worked `weekly-report` skill.
+**[skillweight](https://github.com/lsszz2100/skillweight)** — how much context do your Agent Skills cost before you type a word?
+At startup an agent loads every installed skill's `name` and `description`, then the `SKILL.md` body on
+activation. `skillweight` validates each skill against the Agent Skills specification, weighs the
+startup metadata against a token budget, and flags descriptions that overlap enough to compete for the
+same prompts — one stdlib-only file.
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --json --fail-under 0.9
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --budget 2000
 ```
 
 | Fresh release | What it does |
 | --- | --- |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup token estimate, overlap check. Zero dependencies, 73 tests. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 38 tests, CI on Python 3.9–3.13. |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes for credential patterns and personal data before you publish — without printing the matched value. |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | Token usage report for Claude Code and Codex CLI from local logs only. |
@@ -44,11 +48,21 @@ skilltrigger my-skill --json --fail-under 0.9
 
 <sub>Every tool ships with English, Korean, Japanese and Simplified Chinese documentation.</sub>
 
+## Recent milestones
+
+| | |
+| --- | --- |
+| **Udemy** | Two 5-lecture "Claude Code" courses approved and live on 2026-12-23 — Korean and English — plus a 5-lecture Korean course on Inflearn. |
+| **Google Play** | 79 Android apps live across two accounts — Flutter, Kotlin and Godot titles, with AdMob monetisation and store listings done in-house. |
+| **Roblox** | 19 games published, free to play with small Robux passes. |
+| **Sponsorships & credits** | Sentry OSS Sponsored Business · Neon $250 AI Gateway credit + extended Free plan · Reducto 15,000 credits · ElevenLabs Voice Library · Cartesia voice clone. |
+| **Press** | Startup Daily — "35 mobile games built in 9 days with AI coding agents". |
+
 ## Featured open source
 
 | Repository | ★ | What it is |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | Practical AI-era security curriculum: 75 sections, 522 chapters, and a browser terminal CTF wargame with 4,270 challenges. |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | Practical AI-era security curriculum: 75 sections, 526 chapters, and a browser terminal CTF wargame with 4,375 challenges. |
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
@@ -61,19 +75,23 @@ skilltrigger my-skill --json --fail-under 0.9
 
 | | |
 | --- | --- |
-| **58** Android apps on Google Play | Built, published, and maintained end to end — Flutter, Kotlin, and Godot titles, with AdMob monetisation and store listing work done in-house. |
-| **3,899** Telegram subscribers | [@aiinnovationstudio](https://t.me/aiinnovationstudio), a daily AI tooling and open-source channel. |
+| **79** Android apps on Google Play | Built, published, and maintained end to end — Flutter, Kotlin, and Godot titles, with AdMob monetisation and store listing work done in-house. |
+| **19** Roblox games | Free-to-play experiences with small Robux passes, built and updated in a daily pipeline. |
+| **4,100** Telegram subscribers | [@aiinnovationstudio](https://t.me/aiinnovationstudio), a daily AI tooling and open-source channel. |
+| **2** Udemy courses | *Claude Code in Practice* (English) and *클로드 코드 완전 입문* (Korean) — 5 lectures each, live since December 2026. |
 | **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — AI explained in one minute per video, in Korean, for everyone from primary school to retirees. |
-| **165K** weekly LinkedIn impressions | Writing on AI-assisted development for a practitioner audience ([in/soulai](https://www.linkedin.com/in/soulai/)). |
+| **6,700+** LinkedIn followers | Writing on AI-assisted development for a practitioner audience ([in/soulai](https://www.linkedin.com/in/soulai/)). |
 | **8** technical books | Published on WikiDocs — *GPT & Codex 100*, *Claude 100*, and companion volumes on shorts production and app building. |
 
 ## Writing and teaching
 
 I teach programming, IT, and admissions preparation — 13 years in classrooms and, more recently, in asynchronous courses that people finish. Everything I publish is written for a beginner who has a real deadline, which is why the repos above start at installation rather than at architecture.
 
+- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation* (English) and *클로드 코드 완전 입문 — 설치부터 첫 자동화까지* (Korean), both live
+- **Inflearn** — *클로드 코드로 만드는 실전 자동화* (Korean, 5 lectures)
 - **Claude Code master class** — 17 chapters, quizzes, a playground, and a certificate path ([repo](https://github.com/lsszz2100/claude-code-master-class))
 - **AI security** — VibeHacking, used as lecture material and as a wargame ([repo](https://github.com/lsszz2100/VibeHacking))
-- **Agent Skills** — skilltrigger, the eval harness I use before shipping a skill ([repo](https://github.com/lsszz2100/skilltrigger))
+- **Agent Skills** — skilltrigger for trigger-rate evals and skillweight for context weight ([repos](https://github.com/lsszz2100/skilltrigger))
 - **Courses and books** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
 
 ## Stack
@@ -91,4 +109,4 @@ I teach programming, IT, and admissions preparation — 13 years in classrooms a
 
 [Website](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
 
-<sub>Open to collaboration on developer education, AI tooling, and Korean-language technical content. The fastest way to reach me is a GitHub issue on any repository above.</sub>
+<sub>Open to collaboration on developer education, AI tooling, and Korean-language technical content. For partnerships: **founder@vibecodingschool.cloud** — or open a GitHub issue on any repository above.</sub>

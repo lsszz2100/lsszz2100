@@ -1,0 +1,110 @@
+<div align="center">
+
+# イ・サンソン (Sangseon Lee)
+
+**AI セキュリティ・AI バイブコーディング・AI 自動化の講師 · 技術書著者 · 小さく役に立つツールを作る人**
+
+<sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
+
+![公開リポジトリ](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
+![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
+![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
+
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
+
+[![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
+[![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+
+</div>
+
+---
+
+## 新着 · 2026年12月
+
+**[skillweight](https://github.com/lsszz2100/skillweight)** — エージェントスキルは、一文字も入力する前にどれだけのコンテキストを使っているのでしょう。
+エージェントは起動時にインストールされた全スキルの `name` と `description` を読み、スキルが有効になったときに `SKILL.md` の本文を読みます。
+`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。
+
+```bash
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --budget 2000
+```
+
+| 新しいリリース | 内容 |
+| --- | --- |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動トークン推定、重なりチェック。依存なし、テスト 73 件。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 38 件、Python 3.9–3.13 の CI。 |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更から認証情報パターンと個人情報を、一致値を出力せずに検査します。 |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します。 |
+| **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
+| **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、検索ツール、CLI、MCP サーバー。 |
+
+<sub>すべてのツールに英語・韓国語・日本語・中国語のドキュメントがあります。</sub>
+
+## 最近の実績
+
+| | |
+| --- | --- |
+| **Udemy** | 2026-12-23、「Claude Code」5 講のコース 2 本（韓国語・英語）が承認・公開。Inflearn に韓国語 5 講を掲載中。 |
+| **Google Play** | 2 アカウント合計 79 本のアプリが公開中 — Flutter・Kotlin・Godot、AdMob 収益化とストア掲載まで自前で。 |
+| **Roblox** | 19 本のゲームを公開 — 無料プレイに少額の Robux パス。 |
+| **スポンサー・クレジット** | Sentry OSS Sponsored Business · Neon $250 AI Gateway クレジット + extended Free プラン · Reducto 15,000 クレジット · ElevenLabs Voice Library · Cartesia 音声クローン。 |
+| **メディア** | Startup Daily —「AI コーディングエージェントで 9 日間にモバイルゲーム 35 本を制作」。 |
+
+## 代表的なオープンソース
+
+| リポジトリ | ★ | 内容 |
+| --- | ---: | --- |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 時代の実践セキュリティ課程：75 セクション、526 章、4,375 問のブラウザ端末 CTF ウォーゲーム。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。 |
+| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
+| **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 認定試験のガイドと練習問題。 |
+| **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 韓国語デッキのための AI プレゼンテーションスタジオ — 調査済みスライド、発表原稿、216 テーマ、PPTX/PDF/HTML/MP4 書き出し。 |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI ブラウザ：ページ読解、要約、並べて比べる回答。 |
+| **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 非開発者のための n8n 自動化レシピ。 |
+
+## これまでに作ったもの
+
+| | |
+| --- | --- |
+| **Google Play アプリ 79 本** | 企画から公開・保守まで一貫 — Flutter・Kotlin・Godot、AdMob 収益化とストア掲載も自前で。 |
+| **Roblox ゲーム 19 本** | 少額 Robux パス付きの無料プレイ作品、日次パイプラインで制作・更新。 |
+| **Telegram 登録者 4,100 人** | [@aiinnovationstudio](https://t.me/aiinnovationstudio)、毎日 AI ツールとオープンソースを届けるチャンネル。 |
+| **Udemy コース 2 本** | *Claude Code in Practice*（英語）と *클로드 코드 완전 입문*（韓国語）— 各 5 講、2026 年 12 月公開。 |
+| **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 1 分に 1 つ、小学生から高齢者までの韓国語 AI 解説。 |
+| **LinkedIn フォロワー 6,700+** | 実務者向けの AI 活用開発の記事（[in/soulai](https://www.linkedin.com/in/soulai/)）。 |
+| **技術書 8 冊** | WikiDocs — 『GPT & Codex 100』『Claude 100』、ショート制作とアプリ開発のシリーズ。 |
+
+## 執筆と講義
+
+プログラミング・IT・入試指導を 13 年。最近は最後まで聴ける非同期講座を作っています。締切のある初学者を前提に書くので、上のリポジトリもアーキテクチャではなくインストールから始まります。
+
+- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation*（英語）、*클로드 코드 완전 입문 — 설치부터 첫 자동화까지*（韓国語）、いずれも公開中
+- **Inflearn** — *클로드 코드로 만드는 실전 자동화*（韓国語 5 講）
+- **Claude Code マスタークラス** — 17 章、クイズ、プレイグラウンド、修了証（[リポジトリ](https://github.com/lsszz2100/claude-code-master-class)）
+- **AI セキュリティ** — 教材とウォーゲームの VibeHacking（[リポジトリ](https://github.com/lsszz2100/VibeHacking)）
+- **Agent Skills** — トリガー評価の skilltrigger、コンテキスト重量の skillweight（[リポジトリ](https://github.com/lsszz2100/skilltrigger)）
+- **講座と書籍** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
+
+## スタック
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175c2?style=flat-square&logo=dart&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478cbf?style=flat-square&logo=godotengine&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
+
+## ほか
+
+[ウェブサイト](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+
+<sub>開発者教育、AI ツール、韓国語の技術コンテンツでの協業を歓迎します。パートナーシップ：**founder@vibecodingschool.cloud** または上のリポジトリの GitHub Issue まで。</sub>

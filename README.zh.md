@@ -1,0 +1,110 @@
+<div align="center">
+
+# 李相善 (Sangseon Lee)
+
+**AI 安全 · AI Vibe Coding · AI 自动化讲师 · 技术作者 · 小而实用工具的构建者**
+
+<sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
+
+![公开仓库](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
+![星标](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
+![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
+![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
+
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
+
+[![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
+[![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+
+</div>
+
+---
+
+## 新动态 · 2026 年 12 月
+
+**[skillweight](https://github.com/lsszz2100/skillweight)** — 在你输入一个字之前，你的 Agent Skills 已经占用了多少上下文？
+启动时 agent 会读取每个已安装 skill 的 `name` 和 `description`，激活时再读取 `SKILL.md` 正文。
+`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。
+
+```bash
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --budget 2000
+```
+
+| 最新发布 | 功能 |
+| --- | --- |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动 token 估算、重叠检查。无依赖，73 项测试。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，38 项测试，Python 3.9–3.13 CI。 |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更中的凭据模式和个人信息，且不打印匹配到的值。 |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | 仅用本地日志查看 Claude Code 与 Codex CLI 的 token 用量。 |
+| **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
+| **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 从安装到上下文工程的 17 章韩语课程，含测验和练习场。 |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、搜索工具、CLI、MCP 服务器。 |
+
+<sub>所有工具都提供英语、韩语、日语和简体中文文档。</sub>
+
+## 近期成就
+
+| | |
+| --- | --- |
+| **Udemy** | 2026-12-23 两门 5 讲 "Claude Code" 课程（韩语、英语）获批上线，另有韩语 5 讲课程在 Inflearn 发布。 |
+| **Google Play** | 两个账号共 79 款 Android 应用在线 — Flutter、Kotlin、Godot，AdMob 变现与商店上架均自行完成。 |
+| **Roblox** | 19 款游戏已发布 — 免费游玩加少量 Robux 通行证。 |
+| **赞助与额度** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 额度 + extended Free 计划 · Reducto 15,000 额度 · ElevenLabs Voice Library · Cartesia 声音克隆。 |
+| **媒体** | Startup Daily —《用 AI 编程代理 9 天制作 35 款手机游戏》。 |
+
+## 代表开源项目
+
+| 仓库 | ★ | 简介 |
+| --- | ---: | --- |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 时代实战安全课程：75 个章节、526 篇、4,375 关浏览器终端 CTF 靶场。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。 |
+| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
+| **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 写给从未打开过终端的人的 Codex 实战指南。 |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 认证考试指南与练习题。 |
+| **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 面向韩语演示文稿的 AI 工作室 — 调研过的幻灯片、演讲脚本、216 套主题、PPTX/PDF/HTML/MP4 导出。 |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI 浏览器：读页面、做摘要、并排给出答案。 |
+| **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 写给非开发者的 n8n 自动化配方。 |
+
+## 已交付的作品
+
+| | |
+| --- | --- |
+| **Google Play 应用 79 款** | 从构想到发布维护全程自办 — Flutter、Kotlin、Godot，含 AdMob 变现与商店上架。 |
+| **Roblox 游戏 19 款** | 带少量 Robux 通行证的免费游戏，通过每日流水线制作与更新。 |
+| **Telegram 4,100 订阅者** | [@aiinnovationstudio](https://t.me/aiinnovationstudio)，每天分享 AI 工具与开源项目。 |
+| **Udemy 课程 2 门** | *Claude Code in Practice*（英语）与 *클로드 코드 완전 입문*（韩语）— 各 5 讲，2026 年 12 月上线。 |
+| **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 每分钟一个，面向小学生到长者的韩语 AI 讲解。 |
+| **LinkedIn 粉丝 6,700+** | 写给实践者的 AI 辅助开发文章（[in/soulai](https://www.linkedin.com/in/soulai/)）。 |
+| **技术书 8 本** | 在 WikiDocs 出版 —《GPT & Codex 100》《Claude 100》以及短视频制作与应用开发系列。 |
+
+## 写作与教学
+
+我在课堂里教编程、IT 与升学准备 13 年，现在做能听完的异步课程。内容都以有截止日期的初学者为准，所以上面的仓库也是从安装讲起，而不是从架构讲起。
+
+- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation*（英语）、*클로드 코드 완전 입문 — 설치부터 첫 자동화까지*（韩语），均已上线
+- **Inflearn** — *클로드 코드로 만드는 실전 자동화*（韩语 5 讲）
+- **Claude Code 大师课** — 17 章、测验、练习场、结业证书（[仓库](https://github.com/lsszz2100/claude-code-master-class)）
+- **AI 安全** — 既是教材也是靶场的 VibeHacking（[仓库](https://github.com/lsszz2100/VibeHacking)）
+- **Agent Skills** — 触发率评估 skilltrigger，上下文重量 skillweight（[仓库](https://github.com/lsszz2100/skilltrigger)）
+- **课程与图书** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
+
+## 技术栈
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175c2?style=flat-square&logo=dart&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478cbf?style=flat-square&logo=godotengine&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
+
+## 其他位置
+
+[网站](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+
+<sub>欢迎在开发者教育、AI 工具和韩语技术内容方面合作。合作联系：**founder@vibecodingschool.cloud** 或上述仓库的 GitHub Issue。</sub>

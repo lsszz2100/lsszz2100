@@ -1,0 +1,111 @@
+<div align="center">
+
+# 이상선 (Sangseon Lee)
+
+**AI 보안 · AI 바이브 코딩 · AI 자동화 강사 · 저술가 · 작고 쓸모 있는 도구를 만드는 사람**
+
+<sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 강의 2개 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
+
+![공개 저장소](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
+![스타](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
+![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
+![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
+
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
+
+[![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
+[![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+
+</div>
+
+---
+
+## 새 소식 · 2026년 12월
+
+**[skillweight](https://github.com/lsszz2100/skillweight)** — 에이전트 스킬은 한 글자도 입력하기 전에 얼마나 많은 컨텍스트를 쓰고 있을까요?
+에이전트는 시작할 때 설치된 모든 스킬의 `name`과 `description`을 읽고, 스킬이 활성화될 때 `SKILL.md` 본문을 읽습니다.
+`skillweight`는 각 스킬을 Agent Skills 규격에 맞는지 검증하고, 시작 메타데이터를 토큰 예산과 비교하며,
+같은 요청을 두고 경쟁할 만큼 겹치는 설명을 표시합니다. 표준 라이브러리만 쓰는 파일 하나입니다.
+
+```bash
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --budget 2000
+```
+
+| 최신 릴리스 | 무엇을 하나요 |
+| --- | --- |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작 토큰 추정, 겹침 검사. 의존성 없음, 테스트 73개. |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 트리거율 평가. 의존성 없음, 테스트 38개, Python 3.9–3.13 CI. |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 배포 전 스테이징된 Git 변경에서 자격증명 패턴과 개인정보를, 일치값을 출력하지 않고 검사합니다. |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | 로컬 로그만으로 Claude Code·Codex CLI의 토큰 사용량을 보여 줍니다. |
+| **[autolog](https://github.com/lsszz2100/autolog)** | Windows용 한국어 블로그 작성 보조: AI 초안, 커버 썸네일, 예약 발행. |
+| **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 설치부터 컨텍스트 엔지니어링까지 17챕터, 퀴즈와 놀이터가 있는 한국어 강의. |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 검색 도구, CLI, MCP 서버. |
+
+<sub>모든 도구에 영어·한국어·일본어·중국어 문서가 있습니다.</sub>
+
+## 최근 성과
+
+| | |
+| --- | --- |
+| **유데미** | 2026-12-23 「클로드 코드」 5강 과정 2개(한국어·영어) 승인·라이브, 인프런에 한국어 5강 과정 게시 중. |
+| **Google Play** | 두 계정 합계 79종 앱 라이브 — Flutter·Kotlin·Godot, AdMob 수익화와 스토어 등록까지 직접. |
+| **로블록스** | 19종 게임 공개 — 무료 플레이에 소액 Robux 패스. |
+| **스폰서십·크레딧** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 크레딧 + extended Free 플랜 · Reducto 15,000크레딧 · ElevenLabs Voice Library · Cartesia 음성 복제. |
+| **언론** | 스타트업데일리 — 「AI 코딩 에이전트로 9일 만에 모바일 게임 35종 제작」. |
+
+## 대표 오픈소스
+
+| 저장소 | ★ | 무엇인가요 |
+| --- | ---: | --- |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 시대 실전 보안 커리큘럼: 75섹션, 526챕터, 4,375개 챌린지의 브라우저 터미널 CTF 워게임. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. |
+| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100단계 커리큘럼 — 첫 설치부터 컨텍스트 엔지니어링과 에이전트 하네스까지. |
+| **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 터미널을 한 번도 열어 본 적 없는 사람을 위한 Codex 실습 가이드. |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 인증시험 가이드와 연습 문제. |
+| **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 한국어 덱을 위한 AI 프레젠테이션 스튜디오 — 조사된 슬라이드, 발표 스크립트, 216테마, PPTX/PDF/HTML/MP4 내보내기. |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI 브라우저: 페이지 읽기, 요약, 나란히 비교하는 답변. |
+| **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 비개발자를 위한 n8n 자동화 레시피. |
+
+## 지금까지 만든 것
+
+| | |
+| --- | --- |
+| **Google Play 앱 79종** | 기획부터 출시·유지보수까지 직접 — Flutter·Kotlin·Godot, AdMob 수익화와 스토어 등록까지. |
+| **로블록스 게임 19종** | 소액 Robux 패스를 붙인 무료 플레이 게임, 매일 파이프라인으로 제작·갱신. |
+| **텔레그램 구독자 4,100명** | [@aiinnovationstudio](https://t.me/aiinnovationstudio), 매일 AI 도구와 오픈소스를 전하는 채널. |
+| **유데미 강의 2개** | *Claude Code in Practice*(영어)와 *클로드 코드 완전 입문*(한국어) — 각 5강, 2026년 12월 라이브. |
+| **유튜브** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 1분에 하나씩, 초등학생부터 어르신까지 위한 한국어 AI 설명. |
+| **링크드인 팔로워 6,700+** | 실무자를 위한 AI 활용 개발 글 ([in/soulai](https://www.linkedin.com/in/soulai/)). |
+| **기술서 8권** | 위키독스 — 《GPT & Codex 100》, 《Claude 100》, 쇼츠 제작과 앱 만들기 시리즈. |
+
+## 저술과 강의
+
+프로그래밍·IT·입시를 13년 가르쳤고, 요즘은 끝까지 듣는 비동기 강의를 만듭니다. 마감이 있는 초급자를 기준으로 쓰기 때문에 위 저장소들도 아키텍처가 아니라 설치부터 시작합니다.
+
+- **유데미** — *Claude Code in Practice: From Setup to Daily Automation*(영어), *클로드 코드 완전 입문 — 설치부터 첫 자동화까지*(한국어), 둘 다 라이브
+- **인프런** — *클로드 코드로 만드는 실전 자동화*(한국어 5강)
+- **Claude Code 마스터 클래스** — 17챕터, 퀴즈, 놀이터, 수료증 ([저장소](https://github.com/lsszz2100/claude-code-master-class))
+- **AI 보안** — 강의 교재이자 워게임인 VibeHacking ([저장소](https://github.com/lsszz2100/VibeHacking))
+- **Agent Skills** — 트리거 평가 skilltrigger, 컨텍스트 무게 skillweight ([저장소](https://github.com/lsszz2100/skilltrigger))
+- **강의·책** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
+
+## 기술 스택
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175c2?style=flat-square&logo=dart&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478cbf?style=flat-square&logo=godotengine&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
+
+## 다른 곳에서
+
+[웹사이트](https://vibecodingschool.cloud) · [유튜브 · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [링크드인](https://www.linkedin.com/in/soulai/) · [텔레그램](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+
+<sub>개발자 교육, AI 도구, 한국어 기술 콘텐츠 협업을 환영합니다. 파트너십: **founder@vibecodingschool.cloud** 또는 위 저장소의 GitHub 이슈.</sub>
