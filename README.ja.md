@@ -6,8 +6,8 @@
 
 <sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
-![公開リポジトリ](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
-![スター](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![公開リポジトリ](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -43,6 +43,7 @@ skillweight ~/.claude/skills --budget 2000
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、検索ツール、CLI、MCP サーバー。 |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価（テスト 36 件、CI）。 |
 
 <sub>すべてのツールに英語・韓国語・日本語・中国語のドキュメントがあります。</sub>
 

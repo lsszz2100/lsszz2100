@@ -6,8 +6,8 @@
 
 <sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy courses · 8 technical books · 4,100-person Telegram community</sub>
 
-![Public repositories](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
-![Stars](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![Public repositories](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
+![Stars](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -45,6 +45,7 @@ skillweight ~/.claude/skills --budget 2000
 | **[autolog](https://github.com/lsszz2100/autolog)** | Korean blog writing assistant for Windows: AI drafts, cover thumbnails, scheduled publishing. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | Korean course on disk: 17 chapters from install to context engineering, with quizzes and a playground. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Zero-dependency Python toolkit for the Grok API: streaming, schema-guaranteed JSON, search tools, CLI, MCP server. |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quoted checks, approval-gated email draft, gold-set evaluation (36 tests, CI). |
 
 <sub>Every tool ships with English, Korean, Japanese and Simplified Chinese documentation.</sub>
 

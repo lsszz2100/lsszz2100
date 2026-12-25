@@ -6,8 +6,8 @@
 
 <sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
 
-![公开仓库](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
-![星标](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![公开仓库](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
+![星标](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -43,6 +43,7 @@ skillweight ~/.claude/skills --budget 2000
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 从安装到上下文工程的 17 章韩语课程，含测验和练习场。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、搜索工具、CLI、MCP 服务器。 |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | 基于 LangChain Deep Agents 的补助金与竞赛资格助理：规则闸门、原文引用校验、批准后邮件、答案集评估（36 项测试，CI）。 |
 
 <sub>所有工具都提供英语、韩语、日语和简体中文文档。</sub>
 

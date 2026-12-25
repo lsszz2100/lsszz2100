@@ -6,8 +6,8 @@
 
 <sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 강의 2개 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
 
-![공개 저장소](https://img.shields.io/badge/open--source_repos-37-1f6feb?style=flat-square)
-![스타](https://img.shields.io/badge/stars-425-1f6feb?style=flat-square)
+![공개 저장소](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
+![스타](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -44,6 +44,7 @@ skillweight ~/.claude/skills --budget 2000
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows용 한국어 블로그 작성 보조: AI 초안, 커버 썸네일, 예약 발행. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 설치부터 컨텍스트 엔지니어링까지 17챕터, 퀴즈와 놀이터가 있는 한국어 강의. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 검색 도구, CLI, MCP 서버. |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents 기반 지원사업·공모전 자격 판정 비서: 규칙 관문, 원문 인용 검증, 승인 후 메일, 정답셋 평가(테스트 36개, CI). |
 
 <sub>모든 도구에 영어·한국어·일본어·중국어 문서가 있습니다.</sub>
 
