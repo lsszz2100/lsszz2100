@@ -7,7 +7,7 @@
 <sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 강의 2개 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
 
 ![공개 저장소](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![스타](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
+![스타](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -57,18 +57,19 @@ skillweight ~/.claude/skills --budget 2000
 | **로블록스** | 19종 게임 공개 — 무료 플레이에 소액 Robux 패스. |
 | **스폰서십·크레딧** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 크레딧 + extended Free 플랜 · Reducto 15,000크레딧 · ElevenLabs Voice Library · Cartesia 음성 복제. |
 | **언론** | 스타트업데일리 — 「AI 코딩 에이전트로 9일 만에 모바일 게임 35종 제작」. |
+| **kshorts-studio** | 프로젝트 보관함에 상태(완료·예약·발행)·길이 필터, 합계 요약, CSV 내보내기 추가 — GitHub Actions CI가 기능 시험 462개를 Node 20·22에서 통과. |
 
 ## 대표 오픈소스
 
 | 저장소 | ★ | 무엇인가요 |
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 시대 실전 보안 커리큘럼: 75섹션, 526챕터, 4,375개 챌린지의 브라우저 터미널 CTF 워게임. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. 프로젝트 보관함에서 상태(완료·예약·발행)와 길이로 거르고, 합계 요약과 CSV 내보내기를 지원하며, CI가 기능 시험 462개를 돌립니다. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100단계 커리큘럼 — 첫 설치부터 컨텍스트 엔지니어링과 에이전트 하네스까지. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 터미널을 한 번도 열어 본 적 없는 사람을 위한 Codex 실습 가이드. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 인증시험 가이드와 연습 문제. |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 한국어 덱을 위한 AI 프레젠테이션 스튜디오 — 조사된 슬라이드, 발표 스크립트, 216테마, PPTX/PDF/HTML/MP4 내보내기. |
-| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI 브라우저: 페이지 읽기, 요약, 나란히 비교하는 답변. |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI 브라우저: 페이지 읽기, 요약, 나란히 비교하는 답변. |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 비개발자를 위한 n8n 자동화 레시피. |
 
 ## 지금까지 만든 것

@@ -7,7 +7,7 @@
 <sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
 
 ![公开仓库](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![星标](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
+![星标](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -56,18 +56,19 @@ skillweight ~/.claude/skills --budget 2000
 | **Roblox** | 19 款游戏已发布 — 免费游玩加少量 Robux 通行证。 |
 | **赞助与额度** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 额度 + extended Free 计划 · Reducto 15,000 额度 · ElevenLabs Voice Library · Cartesia 声音克隆。 |
 | **媒体** | Startup Daily —《用 AI 编程代理 9 天制作 35 款手机游戏》。 |
+| **kshorts-studio** | 项目库新增状态与时长筛选、当前列表汇总和 CSV 导出 — GitHub Actions CI 在 Node 20、22 上通过 462 项功能测试。 |
 
 ## 代表开源项目
 
 | 仓库 | ★ | 简介 |
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 时代实战安全课程：75 个章节、526 篇、4,375 关浏览器终端 CTF 靶场。 |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。项目库支持按状态（已完成 · 已预约 · 已发布）与时长筛选、汇总与 CSV 导出；CI 在 Node 20/22 上运行 462 项功能测试。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 写给从未打开过终端的人的 Codex 实战指南。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 认证考试指南与练习题。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 面向韩语演示文稿的 AI 工作室 — 调研过的幻灯片、演讲脚本、216 套主题、PPTX/PDF/HTML/MP4 导出。 |
-| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI 浏览器：读页面、做摘要、并排给出答案。 |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI 浏览器：读页面、做摘要、并排给出答案。 |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 写给非开发者的 n8n 自动化配方。 |
 
 ## 已交付的作品

@@ -7,7 +7,7 @@
 <sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
 ![公開リポジトリ](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![スター](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -56,18 +56,19 @@ skillweight ~/.claude/skills --budget 2000
 | **Roblox** | 19 本のゲームを公開 — 無料プレイに少額の Robux パス。 |
 | **スポンサー・クレジット** | Sentry OSS Sponsored Business · Neon $250 AI Gateway クレジット + extended Free プラン · Reducto 15,000 クレジット · ElevenLabs Voice Library · Cartesia 音声クローン。 |
 | **メディア** | Startup Daily —「AI コーディングエージェントで 9 日間にモバイルゲーム 35 本を制作」。 |
+| **kshorts-studio** | プロジェクトライブラリに状態（完了・予約・公開済み）・長さフィルター、合計の要約、CSV 書き出しを追加 — GitHub Actions CI が機能テスト 462 項目を Node 20・22 で通過。 |
 
 ## 代表的なオープンソース
 
 | リポジトリ | ★ | 内容 |
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 時代の実践セキュリティ課程：75 セクション、526 章、4,375 問のブラウザ端末 CTF ウォーゲーム。 |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 認定試験のガイドと練習問題。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 韓国語デッキのための AI プレゼンテーションスタジオ — 調査済みスライド、発表原稿、216 テーマ、PPTX/PDF/HTML/MP4 書き出し。 |
-| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI ブラウザ：ページ読解、要約、並べて比べる回答。 |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI ブラウザ：ページ読解、要約、並べて比べる回答。 |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 非開発者のための n8n 自動化レシピ。 |
 
 ## これまでに作ったもの

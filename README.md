@@ -7,7 +7,7 @@
 <sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy courses · 8 technical books · 4,100-person Telegram community</sub>
 
 ![Public repositories](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![Stars](https://img.shields.io/badge/stars-431-1f6feb?style=flat-square)
+![Stars](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -58,18 +58,19 @@ skillweight ~/.claude/skills --budget 2000
 | **Roblox** | 19 games published, free to play with small Robux passes. |
 | **Sponsorships & credits** | Sentry OSS Sponsored Business · Neon $250 AI Gateway credit + extended Free plan · Reducto 15,000 credits · ElevenLabs Voice Library · Cartesia voice clone. |
 | **Press** | Startup Daily — "35 mobile games built in 9 days with AI coding agents". |
+| **kshorts-studio** | Project library now filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV — GitHub Actions CI runs the 462-check feature suite on Node 20 and 22. |
 
 ## Featured open source
 
 | Repository | ★ | What it is |
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | Practical AI-era security curriculum: 75 sections, 526 chapters, and a browser terminal CTF wargame with 4,375 challenges. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. The project library filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV; CI runs 462 feature checks. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Study guide and practice set for the Claude architect certification. |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | AI presentation studio for Korean decks — researched slides, speaker scripts, 216 themes, PPTX/PDF/HTML/MP4 export. |
-| **[Nuri](https://github.com/lsszz2100/Nuri)** | 19 | AI browser: page reading, summarisation, and side-by-side answers. |
+| **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI browser: page reading, summarisation, and side-by-side answers. |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | Automation recipes for n8n, written for non-developers. |
 
 ## What I've shipped
