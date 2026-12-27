@@ -95,6 +95,22 @@ skillweight ~/.claude/skills --budget 2000
 - **Agent Skills** — 트리거 평가 skilltrigger, 컨텍스트 무게 skillweight ([저장소](https://github.com/lsszz2100/skilltrigger))
 - **강의·책** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
 
+## 전자책
+
+위키독스에서 본문을 무료로 읽을 수 있고, 전자책(PDF·EPUB)은 위키독스·예스24·교보문고에서 판매합니다. 《피클 100배 활용하기》는 유페이퍼에서 출간해 유페이퍼·예스24·교보문고에서 판매합니다.
+
+| 책 | 정가 | 구매처 |
+| --- | ---: | --- |
+| 《Claude 기초부터 고급까지 100》 | 9,000원 | [위키독스](https://wikidocs.net/book/19729) · [예스24](https://www.yes24.com/product/goods/203153839) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851) |
+| 《GPT & Codex 기초부터 고급까지 100》 | 9,000원 | [위키독스](https://wikidocs.net/book/20375) · [예스24](https://www.yes24.com/product/goods/203153843) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921) |
+| 《처음 시작하는 Gemini Omni》 | 9,000원 | [위키독스](https://wikidocs.net/book/19471) · [예스24](https://www.yes24.com/product/goods/203153770) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903913) |
+| 《Claude Architect 자격증 준비 가이드》 | 8,000원 | [위키독스](https://wikidocs.net/book/19518) · [예스24](https://www.yes24.com/product/goods/203153777) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903921) |
+| 《n8n AI 자동화 가이드》 | 6,000원 | [위키독스](https://wikidocs.net/book/19485) · [예스24](https://www.yes24.com/product/goods/203153782) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904025) |
+| 《피클 초급자 자동화 프로젝트: 블로그 편》 | 6,000원 | [위키독스](https://wikidocs.net/book/22343) · [예스24](https://www.yes24.com/product/goods/203153790) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033) |
+| 《피클 초급자 자동화 프로젝트: 쇼츠 편》 | 6,000원 | [위키독스](https://wikidocs.net/book/22358) · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050) |
+| 《말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩》 | 6,000원 | [위키독스](https://wikidocs.net/book/22421) · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
+| 《피클 100배 활용하기: AI 비서 활용법 120》 | 5,000원 | [유페이퍼](https://aiinnovationstudio.upaper.kr/content/1234993) · [예스24](https://www.yes24.com/product/goods/207289548) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) |
+
 ## 기술 스택
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)

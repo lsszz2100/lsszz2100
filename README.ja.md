@@ -94,6 +94,22 @@ skillweight ~/.claude/skills --budget 2000
 - **Agent Skills** — トリガー評価の skilltrigger、コンテキスト重量の skillweight（[リポジトリ](https://github.com/lsszz2100/skilltrigger)）
 - **講座と書籍** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
 
+## 電子書籍
+
+WikiDocs の書籍は本文を無料で読めます。電子書籍（PDF・EPUB）は WikiDocs・Yes24・Kyobo（教保文庫）で販売しています。『피클 100배 활용하기』は Upaper 出版です。
+
+| 書籍 | 価格 | 購入先 |
+| --- | ---: | --- |
+| 『Claude 기초부터 고급까지 100』 | 9,000원 | [WikiDocs](https://wikidocs.net/book/19729) · [Yes24](https://www.yes24.com/product/goods/203153839) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851) |
+| 『GPT & Codex 기초부터 고급까지 100』 | 9,000원 | [WikiDocs](https://wikidocs.net/book/20375) · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921) |
+| 『처음 시작하는 Gemini Omni』 | 9,000원 | [WikiDocs](https://wikidocs.net/book/19471) · [Yes24](https://www.yes24.com/product/goods/203153770) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903913) |
+| 『Claude Architect 자격증 준비 가이드』 | 8,000원 | [WikiDocs](https://wikidocs.net/book/19518) · [Yes24](https://www.yes24.com/product/goods/203153777) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903921) |
+| 『n8n AI 자동화 가이드』 | 6,000원 | [WikiDocs](https://wikidocs.net/book/19485) · [Yes24](https://www.yes24.com/product/goods/203153782) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904025) |
+| 『피클 초급자 자동화 프로젝트: 블로그 편』 | 6,000원 | [WikiDocs](https://wikidocs.net/book/22343) · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033) |
+| 『피클 초급자 자동화 프로젝트: 쇼츠 편』 | 6,000원 | [WikiDocs](https://wikidocs.net/book/22358) · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050) |
+| 『말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩』 | 6,000원 | [WikiDocs](https://wikidocs.net/book/22421) · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
+| 『피클 100배 활용하기: AI 비서 활용법 120』 | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) |
+
 ## スタック
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)

@@ -96,6 +96,22 @@ I teach programming, IT, and admissions preparation — 13 years in classrooms a
 - **Agent Skills** — skilltrigger for trigger-rate evals and skillweight for context weight ([repos](https://github.com/lsszz2100/skilltrigger))
 - **Courses and books** — [vibecodingschool.cloud](https://vibecodingschool.cloud)
 
+## Books
+
+The WikiDocs titles are free to read online; the e-book (PDF & EPUB) is sold on WikiDocs, Yes24 and Kyobo. *Pickle 100x* is published through Upaper and also sold on Yes24 and Kyobo.
+
+| Book | Price | Where to buy |
+| --- | ---: | --- |
+| *Claude: From Beginner to Advanced in 100 Lessons* | ₩9,000 | [WikiDocs](https://wikidocs.net/book/19729) · [Yes24](https://www.yes24.com/product/goods/203153839) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911851) |
+| *GPT & Codex: From Beginner to Advanced in 100 Lessons* | ₩9,000 | [WikiDocs](https://wikidocs.net/book/20375) · [Yes24](https://www.yes24.com/product/goods/203153843) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911921) |
+| *Getting Started with Gemini Omni* | ₩9,000 | [WikiDocs](https://wikidocs.net/book/19471) · [Yes24](https://www.yes24.com/product/goods/203153770) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903913) |
+| *Claude Architect Certification Study Guide* | ₩8,000 | [WikiDocs](https://wikidocs.net/book/19518) · [Yes24](https://www.yes24.com/product/goods/203153777) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013903921) |
+| *n8n AI Automation Guide* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/19485) · [Yes24](https://www.yes24.com/product/goods/203153782) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904025) |
+| *Pickle Beginner Automation Project: Blog Edition* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22343) · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033) |
+| *Pickle Beginner Automation Project: Shorts Edition* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22358) · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050) |
+| *Android Apps by Talking: Vibe Coding with Google AI Studio* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22421) · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
+| *Pickle 100x: 120 Ways to Use Your AI Assistant* (Upaper) | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) |
+
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
