@@ -27,22 +27,23 @@
 
 **[skillweight](https://github.com/lsszz2100/skillweight)** — 在你输入一个字之前，你的 Agent Skills 已经占用了多少上下文？
 启动时 agent 会读取每个已安装 skill 的 `name` 和 `description`，激活时再读取 `SKILL.md` 正文。
-`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。
+`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。0.2.0 新增基线快照与 CI 用的 `--max-growth` 关卡，避免上下文成本悄悄上涨。
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
 skillweight ~/.claude/skills --budget 2000
+skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 25
 ```
 
 | 最新发布 | 功能 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动 token 估算、重叠检查。无依赖，73 项测试。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动 token 估算、重叠检查，以及基线快照关卡（`--baseline`、`--max-growth`）。无依赖，96 项测试。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，38 项测试，Python 3.9–3.13 CI。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更中的凭据模式和个人信息，且不打印匹配到的值。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | 仅用本地日志查看 Claude Code 与 Codex CLI 的 token 用量。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 从安装到上下文工程的 17 章韩语课程，含测验和练习场。 |
-| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、搜索工具、CLI、MCP 服务器。 |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、实时网页与 X 搜索、图像理解（`--image`）、CLI、MCP 服务器。 |
 | **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | 基于 LangChain Deep Agents 的补助金与竞赛资格助理：规则闸门、原文引用校验、批准后邮件、答案集评估（36 项测试，CI）。 |
 
 <sub>所有工具都提供英语、韩语、日语和简体中文文档。</sub>
@@ -57,6 +58,8 @@ skillweight ~/.claude/skills --budget 2000
 | **赞助与额度** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 额度 + extended Free 计划 · Reducto 15,000 额度 · ElevenLabs Voice Library · Cartesia 声音克隆。 |
 | **媒体** | Startup Daily —《用 AI 编程代理 9 天制作 35 款手机游戏》。 |
 | **kshorts-studio** | 项目库新增状态与时长筛选、当前列表汇总和 CSV 导出 — GitHub Actions CI 在 Node 20、22 上通过 462 项功能测试。 |
+| **skillweight v0.2.0** | 基线快照（`--save-baseline`）与增长关卡：`--baseline FILE --max-growth N` 在启动元数据增长超过上限时退出码 1，并报告新增/删除技能与新增/已解决的发现。96 项测试。 |
+| **grok-builders-kit v0.4.0** | `grok-4.7` 图像理解：`grok-kit ask --image shot.png --image-detail high`（本地文件 → base64 数据 URL，JPEG、PNG、WebP、ICO，25 MiB）。默认主机改为 `api.grok.com`（2026-12-17 起 Grok API 的新地址，旧地址 `api.x.ai` 仍可用），并支持 `GROK_API_KEY` 备用密钥。145 项测试。 |
 
 ## 代表开源项目
 

@@ -29,21 +29,23 @@
 에이전트는 시작할 때 설치된 모든 스킬의 `name`과 `description`을 읽고, 스킬이 활성화될 때 `SKILL.md` 본문을 읽습니다.
 `skillweight`는 각 스킬을 Agent Skills 규격에 맞는지 검증하고, 시작 메타데이터를 토큰 예산과 비교하며,
 같은 요청을 두고 경쟁할 만큼 겹치는 설명을 표시합니다. 표준 라이브러리만 쓰는 파일 하나입니다.
+0.2.0에서 기준선 스냅샷과 CI용 `--max-growth` 관문을 더해 컨텍스트 비용이 슬그머니 늘어나는 것을 잡습니다.
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
 skillweight ~/.claude/skills --budget 2000
+skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 25
 ```
 
 | 최신 릴리스 | 무엇을 하나요 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작 토큰 추정, 겹침 검사. 의존성 없음, 테스트 73개. |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작 토큰 추정, 겹침 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`). 의존성 없음, 테스트 96개. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 트리거율 평가. 의존성 없음, 테스트 38개, Python 3.9–3.13 CI. |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 배포 전 스테이징된 Git 변경에서 자격증명 패턴과 개인정보를, 일치값을 출력하지 않고 검사합니다. |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | 로컬 로그만으로 Claude Code·Codex CLI의 토큰 사용량을 보여 줍니다. |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows용 한국어 블로그 작성 보조: AI 초안, 커버 썸네일, 예약 발행. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 설치부터 컨텍스트 엔지니어링까지 17챕터, 퀴즈와 놀이터가 있는 한국어 강의. |
-| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 검색 도구, CLI, MCP 서버. |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 실시간 웹·X 검색, 이미지 이해(`--image`), CLI, MCP 서버. |
 | **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents 기반 지원사업·공모전 자격 판정 비서: 규칙 관문, 원문 인용 검증, 승인 후 메일, 정답셋 평가(테스트 36개, CI). |
 
 <sub>모든 도구에 영어·한국어·일본어·중국어 문서가 있습니다.</sub>
@@ -58,6 +60,8 @@ skillweight ~/.claude/skills --budget 2000
 | **스폰서십·크레딧** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 크레딧 + extended Free 플랜 · Reducto 15,000크레딧 · ElevenLabs Voice Library · Cartesia 음성 복제. |
 | **언론** | 스타트업데일리 — 「AI 코딩 에이전트로 9일 만에 모바일 게임 35종 제작」. |
 | **kshorts-studio** | 프로젝트 보관함에 상태(완료·예약·발행)·길이 필터, 합계 요약, CSV 내보내기 추가 — GitHub Actions CI가 기능 시험 462개를 Node 20·22에서 통과. |
+| **skillweight v0.2.0** | 기준선 스냅샷(`--save-baseline`)과 증가 관문: `--baseline FILE --max-growth N`이 시작 메타데이터 증가가 한도를 넘으면 종료 코드 1, 추가·삭제 스킬과 새/해소된 발견 사항 보고. 테스트 96개. |
+| **grok-builders-kit v0.4.0** | `grok-4.7` 이미지 이해: `grok-kit ask --image shot.png --image-detail high`(로컬 파일 → base64 데이터 URL, JPEG·PNG·WebP·ICO, 25MiB). 기본 호스트를 `api.grok.com`(2026-12-17부터 Grok API의 새 주소, `api.x.ai`도 계속 지원)으로 바꾸고 `GROK_API_KEY` 대체 키를 지원. 테스트 145개. |
 
 ## 대표 오픈소스
 

@@ -27,22 +27,23 @@
 
 **[skillweight](https://github.com/lsszz2100/skillweight)** — エージェントスキルは、一文字も入力する前にどれだけのコンテキストを使っているのでしょう。
 エージェントは起動時にインストールされた全スキルの `name` と `description` を読み、スキルが有効になったときに `SKILL.md` の本文を読みます。
-`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。
+`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。0.2.0 でベースラインスナップショットと CI 用の `--max-growth` ゲートを追加し、コンテキスト費用のじりじりとした増加を止めます。
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
 skillweight ~/.claude/skills --budget 2000
+skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 25
 ```
 
 | 新しいリリース | 内容 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動トークン推定、重なりチェック。依存なし、テスト 73 件。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動トークン推定、重なりチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 96 件。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 38 件、Python 3.9–3.13 の CI。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更から認証情報パターンと個人情報を、一致値を出力せずに検査します。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
-| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、検索ツール、CLI、MCP サーバー。 |
+| **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、リアルタイムのウェブ・X 検索、画像理解（`--image`）、CLI、MCP サーバー。 |
 | **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価（テスト 36 件、CI）。 |
 
 <sub>すべてのツールに英語・韓国語・日本語・中国語のドキュメントがあります。</sub>
@@ -57,6 +58,8 @@ skillweight ~/.claude/skills --budget 2000
 | **スポンサー・クレジット** | Sentry OSS Sponsored Business · Neon $250 AI Gateway クレジット + extended Free プラン · Reducto 15,000 クレジット · ElevenLabs Voice Library · Cartesia 音声クローン。 |
 | **メディア** | Startup Daily —「AI コーディングエージェントで 9 日間にモバイルゲーム 35 本を制作」。 |
 | **kshorts-studio** | プロジェクトライブラリに状態（完了・予約・公開済み）・長さフィルター、合計の要約、CSV 書き出しを追加 — GitHub Actions CI が機能テスト 462 項目を Node 20・22 で通過。 |
+| **skillweight v0.2.0** | ベースラインスナップショット（`--save-baseline`）と増加ゲート：`--baseline FILE --max-growth N` は起動メタデータの増加が上限を超えると終了コード 1、追加・削除スキルと新規・解消した指摘も報告。テスト 96 件。 |
+| **grok-builders-kit v0.4.0** | `grok-4.7` の画像理解：`grok-kit ask --image shot.png --image-detail high`（ローカルファイル → base64 データ URL、JPEG・PNG・WebP・ICO、25 MiB）。既定ホストを `api.grok.com`（2026-12-17 からの Grok API の新しいホーム、`api.x.ai` も引き続き利用可）に変更し、`GROK_API_KEY` のフォールバックにも対応。テスト 145 件。 |
 
 ## 代表的なオープンソース
 
