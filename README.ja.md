@@ -38,13 +38,13 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | 新しいリリース | 内容 |
 | --- | --- |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動トークン推定、重なりチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 96 件。 |
-| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 38 件、Python 3.9–3.13 の CI。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 59 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行と `--save`・`--compare` の基準比較。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更から認証情報パターンと個人情報を、一致値を出力せずに検査します。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、リアルタイムのウェブ・X 検索、画像理解（`--image`）、CLI、MCP サーバー。 |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価（テスト 36 件、CI）。 |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価、iCalendar 締切エクスポート（テスト 67 件、CI）。 |
 
 <sub>すべてのツールに英語・韓国語・日本語・中国語のドキュメントがあります。</sub>
 
@@ -60,6 +60,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | **kshorts-studio** | プロジェクトライブラリに状態（完了・予約・公開済み）・長さフィルター、合計の要約、CSV 書き出しを追加 — GitHub Actions CI が機能テスト 462 項目を Node 20・22 で通過。 |
 | **skillweight v0.2.0** | ベースラインスナップショット（`--save-baseline`）と増加ゲート：`--baseline FILE --max-growth N` は起動メタデータの増加が上限を超えると終了コード 1、追加・削除スキルと新規・解消した指摘も報告。テスト 96 件。 |
 | **grok-builders-kit v0.4.0** | `grok-4.7` の画像理解：`grok-kit ask --image shot.png --image-detail high`（ローカルファイル → base64 データ URL、JPEG・PNG・WebP・ICO、25 MiB）。既定ホストを `api.grok.com`（2026-12-17 からの Grok API の新しいホーム、`api.x.ai` も引き続き利用可）に変更し、`GROK_API_KEY` のフォールバックにも対応。テスト 145 件。 |
+| **nunchi-agent** | 締切カレンダーのエクスポート：`GET /export.ics` はダッシュボードの判定・検索・締切・並び替えフィルターをそのまま適用し、これから迎える締切ごとに終日 iCalendar 予定を 1 件ずつ生成します。沈黙処理の記録と過ぎた締切は除き、検出した締切延長を反映し、前日リマインダー付き。個別記録は `/d/<run_key>/calendar.ics`。テスト 67 件。 |
+| **skilltrigger v0.3.0** | `--jobs N` で実際のエージェントへのクエリを並行実行しつつ、レポート順はクエリファイルのまま（demo エージェントは不変、JSON に `jobs` を記録）。テスト 59 件、並行実行を確かめるバリアテストを含む。 |
 
 ## 代表的なオープンソース
 

@@ -41,13 +41,13 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | Fresh release | What it does |
 | --- | --- |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup token estimate, overlap check, and a baseline snapshot gate (`--baseline`, `--max-growth`). Zero dependencies, 96 tests. |
-| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 38 tests, CI on Python 3.9–3.13. |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 59 tests, CI on Python 3.9–3.13; `--jobs N` parallel runs and `--save`/`--compare` baselines. |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes for credential patterns and personal data before you publish — without printing the matched value. |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | Token usage report for Claude Code and Codex CLI from local logs only. |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Korean blog writing assistant for Windows: AI drafts, cover thumbnails, scheduled publishing. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | Korean course on disk: 17 chapters from install to context engineering, with quizzes and a playground. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Zero-dependency Python toolkit for the Grok API: streaming, schema-guaranteed JSON, live web/X search, image understanding (`--image`), CLI, MCP server. |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quoted checks, approval-gated email draft, gold-set evaluation (36 tests, CI). |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quoted checks, approval-gated email draft, gold-set evaluation, iCalendar deadline export (67 tests, CI). |
 
 <sub>Every tool ships with English, Korean, Japanese and Simplified Chinese documentation.</sub>
 
@@ -63,6 +63,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | **kshorts-studio** | Project library now filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV — GitHub Actions CI runs the 462-check feature suite on Node 20 and 22. |
 | **skillweight v0.2.0** | Baseline snapshots (`--save-baseline`) and a growth gate: `--baseline FILE --max-growth N` exits 1 when startup metadata grows past the limit, and reports added/removed skills plus new or resolved findings. 96 tests. |
 | **grok-builders-kit v0.4.0** | Image understanding for `grok-4.7`: `grok-kit ask --image shot.png --image-detail high` (local file → base64 data URL, JPEG/PNG/WebP/ICO, 25 MiB). Default host is now `api.grok.com` (the Grok API's home since 2026-12-17; `api.x.ai` still accepted) and `GROK_API_KEY` works as a fallback key. 145 tests. |
+| **nunchi-agent** | Deadline calendar export: `GET /export.ics` follows the dashboard's decision, search, due and sort filters and writes one all-day iCalendar event per upcoming deadline — silent runs and past deadlines skipped, detected extensions honoured, a reminder one day before. Single runs export from `/d/<run_key>/calendar.ics`. 67 tests. |
+| **skilltrigger v0.3.0** | `--jobs N` runs real-agent queries in parallel while the report keeps query-file order (demo agent unchanged, JSON records `jobs`). 59 tests, including a barrier test that proves queries overlap. |
 
 ## Featured open source
 
