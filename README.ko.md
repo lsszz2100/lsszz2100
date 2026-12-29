@@ -6,8 +6,8 @@
 
 <sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 강의 2개 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
 
-![공개 저장소](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![스타](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
+![공개 저장소](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
+![스타](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -17,7 +17,7 @@
 
 [![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
 [![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-107%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
@@ -29,7 +29,7 @@
 에이전트는 시작할 때 설치된 모든 스킬의 `name`과 `description`을 읽고, 스킬이 활성화될 때 `SKILL.md` 본문을 읽습니다.
 `skillweight`는 각 스킬을 Agent Skills 규격에 맞는지 검증하고, 시작 메타데이터를 토큰 예산과 비교하며,
 같은 요청을 두고 경쟁할 만큼 겹치는 설명을 표시합니다. 표준 라이브러리만 쓰는 파일 하나입니다.
-0.2.0에서 기준선 스냅샷과 CI용 `--max-growth` 관문을 더해 컨텍스트 비용이 슬그머니 늘어나는 것을 잡습니다.
+0.3.0에서 필요할 때 읽는 참조 파일 무게(`Refs` 열), 본문 중복(`W055`)·미참조 파일(`W056`) 검사, `--ignore GLOB`을 더했고, 기준선 스냅샷과 CI용 `--max-growth` 관문으로 컨텍스트 비용이 슬그머니 늘어나는 것도 잡습니다.
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
@@ -39,10 +39,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | 최신 릴리스 | 무엇을 하나요 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작 토큰 추정, 겹침 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`). 의존성 없음, 테스트 96개. |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작·본문·참조 토큰 추정(`Refs`), 설명·본문 겹침 검사, 미참조 파일 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`). 의존성 없음, 테스트 108개, Python 3.9–3.13 CI. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 트리거율 평가. 의존성 없음, 테스트 59개, Python 3.9–3.13 CI. `--jobs N` 병렬 실행과 `--save`·`--compare` 기준선 비교. |
-| **[release-scope](https://github.com/lsszz2100/release-scope)** | 배포 전 스테이징된 Git 변경에서 자격증명 패턴과 개인정보를, 일치값을 출력하지 않고 검사합니다. |
-| **[agentspend](https://github.com/lsszz2100/agentspend)** | 로컬 로그만으로 Claude Code·Codex CLI의 토큰 사용량을 보여 줍니다. |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 배포 전 스테이징된 Git 변경 — 커밋 범위는 `--range`, `HEAD` 전체 트리는 `--all` — 에서 자격증명 패턴과 개인정보를, 일치값을 출력하지 않고 검사합니다. `--install-hook` 커밋 전 훅, 테스트 34개. |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | 로컬 로그만으로 Claude Code·Codex CLI의 토큰 사용량을 보여 줍니다: 주·월 집계, 직전 기간 비교, CSV 내보내기. |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows용 한국어 블로그 작성 보조: AI 초안, 커버 썸네일, 예약 발행. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 설치부터 컨텍스트 엔지니어링까지 17챕터, 퀴즈와 놀이터가 있는 한국어 강의. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 실시간 웹·X 검색, 이미지 이해(`--image`), CLI, MCP 서버. |
@@ -54,13 +54,16 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skillweight v0.3.0** | 필요할 때 읽는 참조 파일 무게(`Refs` 열), 본문 중복(`W055`)·미참조 파일(`W056`) 검사, 스킬 건너뛰기 `--ignore GLOB`. 테스트 108개, Python 3.9–3.13 CI 통과. |
+| **release-scope v0.3.0** | `--range A..B`로 브랜치·풀 리퀘스트의 바뀐 파일을 끝 커밋 트리에서 검사, `--all`로 `HEAD` 추적 파일 전체 검사, `--install-hook` 커밋 전 훅. 테스트 34개. |
+| **kshorts-studio · Hook Doctor** | 대본 편집기에서 첫 문장·호기심·구체성·분량·호흡·행동 유도 6항목으로 훅을 점수와 S–D 등급으로 진단하고 핵심 팁을 제시합니다. 4개 국어 문서 갱신. |
+| **agentspend v0.2.0** | Claude Code·Codex CLI 토큰 사용량 주·월 집계(`--by week\|month`), 직전 기간 비교(`--compare`), CSV 내보내기(`--csv`). |
 | **유데미** | 2026-12-23 「클로드 코드」 5강 과정 2개(한국어·영어) 승인·라이브, 인프런에 한국어 5강 과정 게시 중. |
 | **Google Play** | 두 계정 합계 79종 앱 라이브 — Flutter·Kotlin·Godot, AdMob 수익화와 스토어 등록까지 직접. |
 | **로블록스** | 19종 게임 공개 — 무료 플레이에 소액 Robux 패스. |
 | **스폰서십·크레딧** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 크레딧 + extended Free 플랜 · Reducto 15,000크레딧 · ElevenLabs Voice Library · Cartesia 음성 복제. |
 | **언론** | 스타트업데일리 — 「AI 코딩 에이전트로 9일 만에 모바일 게임 35종 제작」. |
 | **kshorts-studio** | 프로젝트 보관함에 상태(완료·예약·발행)·길이 필터, 합계 요약, CSV 내보내기 추가 — GitHub Actions CI가 기능 시험 462개를 Node 20·22에서 통과. |
-| **skillweight v0.2.0** | 기준선 스냅샷(`--save-baseline`)과 증가 관문: `--baseline FILE --max-growth N`이 시작 메타데이터 증가가 한도를 넘으면 종료 코드 1, 추가·삭제 스킬과 새/해소된 발견 사항 보고. 테스트 96개. |
 | **grok-builders-kit v0.4.0** | `grok-4.7` 이미지 이해: `grok-kit ask --image shot.png --image-detail high`(로컬 파일 → base64 데이터 URL, JPEG·PNG·WebP·ICO, 25MiB). 기본 호스트를 `api.grok.com`(2026-12-17부터 Grok API의 새 주소, `api.x.ai`도 계속 지원)으로 바꾸고 `GROK_API_KEY` 대체 키를 지원. 테스트 145개. |
 | **nunchi-agent** | 마감 캘린더 내보내기: `GET /export.ics`가 대시보드의 판단·검색·마감 임박·정렬 필터를 그대로 따라 다가오는 마감마다 종일 iCalendar 일정 하나씩을 만들어 줍니다. 침묵 처리 기록과 지난 마감은 빼고, 감지된 마감 연장을 반영하며 하루 전 알림이 붙습니다. 개별 기록은 `/d/<run_key>/calendar.ics`. 테스트 67개. |
 | **skilltrigger v0.3.0** | `--jobs N`으로 실제 에이전트 질의를 병렬 실행하면서 보고서 순서는 질의 파일 그대로 유지(demo 에이전트는 그대로, JSON에 `jobs` 기록). 테스트 59개, 병렬 실행을 확인하는 배리어 테스트 포함. |
@@ -69,8 +72,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | 저장소 | ★ | 무엇인가요 |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 시대 실전 보안 커리큘럼: 75섹션, 526챕터, 4,375개 챌린지의 브라우저 터미널 CTF 워게임. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. 프로젝트 보관함에서 상태(완료·예약·발행)와 길이로 거르고, 합계 요약과 CSV 내보내기를 지원하며, CI가 기능 시험 462개를 돌립니다. |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | AI 시대 실전 보안 커리큘럼: 75섹션, 526챕터, 4,375개 챌린지의 브라우저 터미널 CTF 워게임. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. 프로젝트 보관함에서 상태(완료·예약·발행)와 길이로 거르고, 합계 요약과 CSV 내보내기를 지원하며, CI가 기능 시험 462개를 돌립니다. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100단계 커리큘럼 — 첫 설치부터 컨텍스트 엔지니어링과 에이전트 하네스까지. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 터미널을 한 번도 열어 본 적 없는 사람을 위한 Codex 실습 가이드. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 인증시험 가이드와 연습 문제. |

@@ -6,8 +6,8 @@
 
 <sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy courses · 8 technical books · 4,100-person Telegram community</sub>
 
-![Public repositories](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![Stars](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
+![Public repositories](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
+![Stars](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -17,7 +17,7 @@
 
 [![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
 [![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-107%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
@@ -29,8 +29,9 @@
 At startup an agent loads every installed skill's `name` and `description`, then the `SKILL.md` body on
 activation. `skillweight` validates each skill against the Agent Skills specification, weighs the
 startup metadata against a token budget, and flags descriptions that overlap enough to compete for the
-same prompts — one stdlib-only file. Version 0.2.0 adds baseline snapshots and a
-`--max-growth` gate for CI, so context cost cannot creep up unnoticed.
+same prompts — one stdlib-only file. Version 0.3.0 adds the level-3 reference weight
+(`Refs` column), duplicate-body (`W055`) and unreferenced-file (`W056`) checks, `--ignore GLOB`,
+and baseline snapshots with a `--max-growth` gate for CI.
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
@@ -40,10 +41,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | Fresh release | What it does |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup token estimate, overlap check, and a baseline snapshot gate (`--baseline`, `--max-growth`). Zero dependencies, 96 tests. |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup / body / reference token estimates (`Refs`), description and body overlap, unreferenced-file check, and a baseline snapshot gate (`--baseline`, `--max-growth`). Zero dependencies, 108 tests, CI on Python 3.9–3.13. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 59 tests, CI on Python 3.9–3.13; `--jobs N` parallel runs and `--save`/`--compare` baselines. |
-| **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes for credential patterns and personal data before you publish — without printing the matched value. |
-| **[agentspend](https://github.com/lsszz2100/agentspend)** | Token usage report for Claude Code and Codex CLI from local logs only. |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes — or a commit range with `--range`, the whole `HEAD` tree with `--all` — for credential patterns and personal data, without printing the matched value. Pre-commit hook via `--install-hook`, 34 tests. |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | Token usage report for Claude Code and Codex CLI from local logs only: weekly and monthly totals, previous-period comparison and CSV export. |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Korean blog writing assistant for Windows: AI drafts, cover thumbnails, scheduled publishing. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | Korean course on disk: 17 chapters from install to context engineering, with quizzes and a playground. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Zero-dependency Python toolkit for the Grok API: streaming, schema-guaranteed JSON, live web/X search, image understanding (`--image`), CLI, MCP server. |
@@ -55,13 +56,16 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skillweight v0.3.0** | Reference weight (`Refs` column) for the text files a skill reads on demand, `W055` duplicate-body and `W056` unreferenced-file checks, and `--ignore GLOB` to skip skills. 108 tests, CI green on Python 3.9–3.13. |
+| **release-scope v0.3.0** | `--range A..B` reviews a branch or pull request from the end commit's tree, `--all` sweeps every file tracked in `HEAD` before a repo goes public, and `--install-hook` adds a pre-commit hook. 34 tests. |
+| **kshorts-studio · Hook Doctor** | The script editor now diagnoses a short's hook on six checks — first sentence, curiosity, specificity, length, breath and call to action — with a score, an S–D grade and the top tip. Docs in four languages updated. |
+| **agentspend v0.2.0** | Weekly and monthly totals (`--by week\|month`), previous-period comparison (`--compare`) and CSV export (`--csv`) for Claude Code and Codex CLI token usage. |
 | **Udemy** | Two 5-lecture "Claude Code" courses approved and live on 2026-12-23 — Korean and English — plus a 5-lecture Korean course on Inflearn. |
 | **Google Play** | 79 Android apps live across two accounts — Flutter, Kotlin and Godot titles, with AdMob monetisation and store listings done in-house. |
 | **Roblox** | 19 games published, free to play with small Robux passes. |
 | **Sponsorships & credits** | Sentry OSS Sponsored Business · Neon $250 AI Gateway credit + extended Free plan · Reducto 15,000 credits · ElevenLabs Voice Library · Cartesia voice clone. |
 | **Press** | Startup Daily — "35 mobile games built in 9 days with AI coding agents". |
 | **kshorts-studio** | Project library now filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV — GitHub Actions CI runs the 462-check feature suite on Node 20 and 22. |
-| **skillweight v0.2.0** | Baseline snapshots (`--save-baseline`) and a growth gate: `--baseline FILE --max-growth N` exits 1 when startup metadata grows past the limit, and reports added/removed skills plus new or resolved findings. 96 tests. |
 | **grok-builders-kit v0.4.0** | Image understanding for `grok-4.7`: `grok-kit ask --image shot.png --image-detail high` (local file → base64 data URL, JPEG/PNG/WebP/ICO, 25 MiB). Default host is now `api.grok.com` (the Grok API's home since 2026-12-17; `api.x.ai` still accepted) and `GROK_API_KEY` works as a fallback key. 145 tests. |
 | **nunchi-agent** | Deadline calendar export: `GET /export.ics` follows the dashboard's decision, search, due and sort filters and writes one all-day iCalendar event per upcoming deadline — silent runs and past deadlines skipped, detected extensions honoured, a reminder one day before. Single runs export from `/d/<run_key>/calendar.ics`. 67 tests. |
 | **skilltrigger v0.3.0** | `--jobs N` runs real-agent queries in parallel while the report keeps query-file order (demo agent unchanged, JSON records `jobs`). 59 tests, including a barrier test that proves queries overlap. |
@@ -70,8 +74,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | Repository | ★ | What it is |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | Practical AI-era security curriculum: 75 sections, 526 chapters, and a browser terminal CTF wargame with 4,375 challenges. |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. The project library filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV; CI runs 462 feature checks. |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | Practical AI-era security curriculum: 75 sections, 526 chapters, and a browser terminal CTF wargame with 4,375 challenges. |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. The project library filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV; CI runs 462 feature checks. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Study guide and practice set for the Claude architect certification. |

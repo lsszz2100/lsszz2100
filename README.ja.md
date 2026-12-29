@@ -6,8 +6,8 @@
 
 <sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
-![公開リポジトリ](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![スター](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
+![公開リポジトリ](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -17,7 +17,7 @@
 
 [![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
 [![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-107%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
@@ -27,7 +27,7 @@
 
 **[skillweight](https://github.com/lsszz2100/skillweight)** — エージェントスキルは、一文字も入力する前にどれだけのコンテキストを使っているのでしょう。
 エージェントは起動時にインストールされた全スキルの `name` と `description` を読み、スキルが有効になったときに `SKILL.md` の本文を読みます。
-`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。0.2.0 でベースラインスナップショットと CI 用の `--max-growth` ゲートを追加し、コンテキスト費用のじりじりとした増加を止めます。
+`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。0.3.0 でオンデマンドで読む参照ファイルの重さ（`Refs` 列）、本文の重複（`W055`）・未参照ファイル（`W056`）のチェック、`--ignore GLOB` を追加し、ベースラインスナップショットと CI 用の `--max-growth` ゲートでコンテキスト費用のじりじりとした増加も止めます。
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
@@ -37,10 +37,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | 新しいリリース | 内容 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動トークン推定、重なりチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 96 件。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 108 件、Python 3.9–3.13 の CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 59 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行と `--save`・`--compare` の基準比較。 |
-| **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更から認証情報パターンと個人情報を、一致値を出力せずに検査します。 |
-| **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します。 |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更 — コミット範囲は `--range`、`HEAD` の全ファイルは `--all` — から認証情報パターンと個人情報を、一致値を出力せずに検査します。`--install-hook` のコミット前フック、テスト 34 件。 |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します：週・月集計、前期間との比較、CSV 書き出しに対応。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、リアルタイムのウェブ・X 検索、画像理解（`--image`）、CLI、MCP サーバー。 |
@@ -52,13 +52,16 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skillweight v0.3.0** | オンデマンドで読む参照ファイルの重さ（`Refs` 列）、本文の重複（`W055`）・未参照ファイル（`W056`）のチェック、スキルを除外する `--ignore GLOB`。テスト 108 件、Python 3.9–3.13 の CI 合格。 |
+| **release-scope v0.3.0** | `--range A..B` でブランチ・PR の変更ファイルを末尾コミットのツリーから検査、`--all` で `HEAD` の追跡ファイル全体を検査、`--install-hook` のコミット前フック。テスト 34 件。 |
+| **kshorts-studio · Hook Doctor** | 台本エディターが最初の文・好奇心・具体性・分量・息継ぎ・行動喚起の 6 項目でフックを点数と S–D 評価で診断し、要点のヒントを出します。4 言語のドキュメント更新。 |
+| **agentspend v0.2.0** | Claude Code・Codex CLI のトークン使用量を週・月集計（`--by week\|month`）、前期間比較（`--compare`）、CSV 書き出し（`--csv`）。 |
 | **Udemy** | 2026-12-23、「Claude Code」5 講のコース 2 本（韓国語・英語）が承認・公開。Inflearn に韓国語 5 講を掲載中。 |
 | **Google Play** | 2 アカウント合計 79 本のアプリが公開中 — Flutter・Kotlin・Godot、AdMob 収益化とストア掲載まで自前で。 |
 | **Roblox** | 19 本のゲームを公開 — 無料プレイに少額の Robux パス。 |
 | **スポンサー・クレジット** | Sentry OSS Sponsored Business · Neon $250 AI Gateway クレジット + extended Free プラン · Reducto 15,000 クレジット · ElevenLabs Voice Library · Cartesia 音声クローン。 |
 | **メディア** | Startup Daily —「AI コーディングエージェントで 9 日間にモバイルゲーム 35 本を制作」。 |
 | **kshorts-studio** | プロジェクトライブラリに状態（完了・予約・公開済み）・長さフィルター、合計の要約、CSV 書き出しを追加 — GitHub Actions CI が機能テスト 462 項目を Node 20・22 で通過。 |
-| **skillweight v0.2.0** | ベースラインスナップショット（`--save-baseline`）と増加ゲート：`--baseline FILE --max-growth N` は起動メタデータの増加が上限を超えると終了コード 1、追加・削除スキルと新規・解消した指摘も報告。テスト 96 件。 |
 | **grok-builders-kit v0.4.0** | `grok-4.7` の画像理解：`grok-kit ask --image shot.png --image-detail high`（ローカルファイル → base64 データ URL、JPEG・PNG・WebP・ICO、25 MiB）。既定ホストを `api.grok.com`（2026-12-17 からの Grok API の新しいホーム、`api.x.ai` も引き続き利用可）に変更し、`GROK_API_KEY` のフォールバックにも対応。テスト 145 件。 |
 | **nunchi-agent** | 締切カレンダーのエクスポート：`GET /export.ics` はダッシュボードの判定・検索・締切・並び替えフィルターをそのまま適用し、これから迎える締切ごとに終日 iCalendar 予定を 1 件ずつ生成します。沈黙処理の記録と過ぎた締切は除き、検出した締切延長を反映し、前日リマインダー付き。個別記録は `/d/<run_key>/calendar.ics`。テスト 67 件。 |
 | **skilltrigger v0.3.0** | `--jobs N` で実際のエージェントへのクエリを並行実行しつつ、レポート順はクエリファイルのまま（demo エージェントは不変、JSON に `jobs` を記録）。テスト 59 件、並行実行を確かめるバリアテストを含む。 |
@@ -67,8 +70,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | リポジトリ | ★ | 内容 |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 時代の実践セキュリティ課程：75 セクション、526 章、4,375 問のブラウザ端末 CTF ウォーゲーム。 |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | AI 時代の実践セキュリティ課程：75 セクション、526 章、4,375 問のブラウザ端末 CTF ウォーゲーム。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 認定試験のガイドと練習問題。 |

@@ -6,8 +6,8 @@
 
 <sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
 
-![公开仓库](https://img.shields.io/badge/open--source_repos-38-1f6feb?style=flat-square)
-![星标](https://img.shields.io/badge/stars-432-1f6feb?style=flat-square)
+![公开仓库](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
+![星标](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -17,7 +17,7 @@
 
 [![skillweight](https://img.shields.io/badge/%E2%9A%96_skillweight-Agent_Skill_context_weight-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skillweight)
 [![skilltrigger](https://img.shields.io/badge/%F0%9F%8E%AF_skilltrigger-Agent_Skill_trigger_evals-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/skilltrigger)
-[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-105%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
+[![VibeHacking](https://img.shields.io/badge/%E2%9A%94_VibeHacking-107%E2%98%85-0b0f19?style=for-the-badge&logo=github)](https://github.com/lsszz2100/VibeHacking)
 
 </div>
 
@@ -27,7 +27,7 @@
 
 **[skillweight](https://github.com/lsszz2100/skillweight)** — 在你输入一个字之前，你的 Agent Skills 已经占用了多少上下文？
 启动时 agent 会读取每个已安装 skill 的 `name` 和 `description`，激活时再读取 `SKILL.md` 正文。
-`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。0.2.0 新增基线快照与 CI 用的 `--max-growth` 关卡，避免上下文成本悄悄上涨。
+`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。0.3.0 新增按需读取的引用文件权重（`Refs` 列）、正文重复（`W055`）与未引用文件（`W056`）检查、`--ignore GLOB`，并用基线快照与 CI 用的 `--max-growth` 关卡防止上下文成本悄悄上涨。
 
 ```bash
 pipx install git+https://github.com/lsszz2100/skillweight
@@ -37,10 +37,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | 最新发布 | 功能 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动 token 估算、重叠检查，以及基线快照关卡（`--baseline`、`--max-growth`）。无依赖，96 项测试。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动·正文·引用 token 估算（`Refs`）、描述与正文重叠检查、未引用文件检查，以及基线快照关卡（`--baseline`、`--max-growth`）。无依赖，108 项测试，Python 3.9–3.13 CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，59 项测试，Python 3.9–3.13 CI。`--jobs N` 并行运行与 `--save`、`--compare` 基准比较。 |
-| **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更中的凭据模式和个人信息，且不打印匹配到的值。 |
-| **[agentspend](https://github.com/lsszz2100/agentspend)** | 仅用本地日志查看 Claude Code 与 Codex CLI 的 token 用量。 |
+| **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更——提交范围用 `--range`，`HEAD` 全部文件用 `--all`——中的凭据模式和个人信息，且不打印匹配到的值。`--install-hook` 提交前钩子，34 项测试。 |
+| **[agentspend](https://github.com/lsszz2100/agentspend)** | 仅用本地日志查看 Claude Code 与 Codex CLI 的 token 用量：周/月汇总、与上一周期比较、CSV 导出。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 从安装到上下文工程的 17 章韩语课程，含测验和练习场。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、实时网页与 X 搜索、图像理解（`--image`）、CLI、MCP 服务器。 |
@@ -52,13 +52,16 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skillweight v0.3.0** | 按需读取的引用文件权重（`Refs` 列）、正文重复（`W055`）与未引用文件（`W056`）检查、跳过技能的 `--ignore GLOB`。108 项测试，Python 3.9–3.13 CI 通过。 |
+| **release-scope v0.3.0** | `--range A..B` 从末端提交的树检查分支或 PR 改动的文件，`--all` 检查 `HEAD` 跟踪的全部文件，`--install-hook` 提交前钩子。34 项测试。 |
+| **kshorts-studio · Hook Doctor** | 脚本编辑器按首句、好奇心、具体性、篇幅、呼吸、行动号召 6 项为开头钩子评分并给出 S–D 等级和首要提示。四语言文档更新。 |
+| **agentspend v0.2.0** | Claude Code 与 Codex CLI 的 token 用量周/月汇总（`--by week\|month`）、上一周期比较（`--compare`）、CSV 导出（`--csv`）。 |
 | **Udemy** | 2026-12-23 两门 5 讲 "Claude Code" 课程（韩语、英语）获批上线，另有韩语 5 讲课程在 Inflearn 发布。 |
 | **Google Play** | 两个账号共 79 款 Android 应用在线 — Flutter、Kotlin、Godot，AdMob 变现与商店上架均自行完成。 |
 | **Roblox** | 19 款游戏已发布 — 免费游玩加少量 Robux 通行证。 |
 | **赞助与额度** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 额度 + extended Free 计划 · Reducto 15,000 额度 · ElevenLabs Voice Library · Cartesia 声音克隆。 |
 | **媒体** | Startup Daily —《用 AI 编程代理 9 天制作 35 款手机游戏》。 |
 | **kshorts-studio** | 项目库新增状态与时长筛选、当前列表汇总和 CSV 导出 — GitHub Actions CI 在 Node 20、22 上通过 462 项功能测试。 |
-| **skillweight v0.2.0** | 基线快照（`--save-baseline`）与增长关卡：`--baseline FILE --max-growth N` 在启动元数据增长超过上限时退出码 1，并报告新增/删除技能与新增/已解决的发现。96 项测试。 |
 | **grok-builders-kit v0.4.0** | `grok-4.7` 图像理解：`grok-kit ask --image shot.png --image-detail high`（本地文件 → base64 数据 URL，JPEG、PNG、WebP、ICO，25 MiB）。默认主机改为 `api.grok.com`（2026-12-17 起 Grok API 的新地址，旧地址 `api.x.ai` 仍可用），并支持 `GROK_API_KEY` 备用密钥。145 项测试。 |
 | **nunchi-agent** | 截止日历导出：`GET /export.ics` 沿用仪表盘的决定、搜索、即将截止与排序筛选，为每个即将到来的截止日期生成一个全天 iCalendar 日程——跳过静默记录与已过期截止日期，采用检测到的延期日期，并带提前一天提醒。单条记录用 `/d/<run_key>/calendar.ics`。67 项测试。 |
 | **skilltrigger v0.3.0** | `--jobs N` 并行运行针对真实智能体的查询，报告顺序仍与查询文件一致（demo 智能体不变，JSON 记录 `jobs`）。59 项测试，含证明并发执行的屏障测试。 |
@@ -67,8 +70,8 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | 仓库 | ★ | 简介 |
 | --- | ---: | --- |
-| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 105 | AI 时代实战安全课程：75 个章节、526 篇、4,375 关浏览器终端 CTF 靶场。 |
-| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 76 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。项目库支持按状态（已完成 · 已预约 · 已发布）与时长筛选、汇总与 CSV 导出；CI 在 Node 20/22 上运行 462 项功能测试。 |
+| **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | AI 时代实战安全课程：75 个章节、526 篇、4,375 关浏览器终端 CTF 靶场。 |
+| **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。项目库支持按状态（已完成 · 已预约 · 已发布）与时长筛选、汇总与 CSV 导出；CI 在 Node 20/22 上运行 462 项功能测试。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 写给从未打开过终端的人的 Codex 实战指南。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 认证考试指南与练习题。 |
