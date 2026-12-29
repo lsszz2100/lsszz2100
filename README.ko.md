@@ -118,7 +118,7 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | 《피클 초급자 자동화 프로젝트: 블로그 편》 | 6,000원 | [위키독스](https://wikidocs.net/book/22343) · [예스24](https://www.yes24.com/product/goods/203153790) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033) |
 | 《피클 초급자 자동화 프로젝트: 쇼츠 편》 | 6,000원 | [위키독스](https://wikidocs.net/book/22358) · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050) |
 | 《말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩》 | 6,000원 | [위키독스](https://wikidocs.net/book/22421) · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
-| 《피클 100배 활용하기: AI 비서 활용법 120》 | 5,000원 | [유페이퍼](https://aiinnovationstudio.upaper.kr/content/1234993) · [예스24](https://www.yes24.com/product/goods/207289548) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) |
+| 《피클 100배 활용하기: AI 비서 활용법 120》 | 5,000원 | [유페이퍼](https://aiinnovationstudio.upaper.kr/content/1234993) · [예스24](https://www.yes24.com/product/goods/207289548) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=411206053) |
 
 ## 기술 스택
 

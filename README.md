@@ -120,7 +120,7 @@ The WikiDocs titles are free to read online; the e-book (PDF & EPUB) is sold on 
 | *Pickle Beginner Automation Project: Blog Edition* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22343) · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033) |
 | *Pickle Beginner Automation Project: Shorts Edition* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22358) · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050) |
 | *Android Apps by Talking: Vibe Coding with Google AI Studio* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22421) · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
-| *Pickle 100x: 120 Ways to Use Your AI Assistant* (Upaper) | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) |
+| *Pickle 100x: 120 Ways to Use Your AI Assistant* (Upaper) | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) · [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=411206053) |
 
 ## Stack
 
