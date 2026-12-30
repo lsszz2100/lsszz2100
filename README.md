@@ -120,6 +120,8 @@ The WikiDocs titles are free to read online; the e-book (PDF & EPUB) is sold on 
 | *Android Apps by Talking: Vibe Coding with Google AI Studio* | ₩6,000 | [WikiDocs](https://wikidocs.net/book/22421) · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
 | *Pickle 100x: 120 Ways to Use Your AI Assistant* (Upaper) | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) · [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=411206053) |
 
+**Free previews:** 90-second samples of 13 AI audiobooks (Claude, GPT & Codex, n8n, Gemini Omni) in six languages — no sign-up: **[lsszz2100.github.io/audiobooks](https://lsszz2100.github.io/audiobooks/)** · full titles on [Gumroad](https://ranker41.gumroad.com/) and [itch.io](https://aiinnovationstudio.itch.io/).
+
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -133,6 +135,6 @@ The WikiDocs titles are free to read online; the e-book (PDF & EPUB) is sold on 
 
 ## Elsewhere
 
-[Website](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+[Website](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io) · [Try Pickle — personal AI assistant](https://pickle.com/i/DTPK7SW3)
 
 <sub>Open to collaboration on developer education, AI tooling, and Korean-language technical content. For partnerships: **founder@vibecodingschool.cloud** — or open a GitHub issue on any repository above.</sub>

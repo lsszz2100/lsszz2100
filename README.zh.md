@@ -120,6 +120,8 @@ WikiDocs 的书籍可免费在线阅读；电子书（PDF·EPUB）在 WikiDocs�
 | 《말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩》 | 6,000원 | [WikiDocs](https://wikidocs.net/book/22421) · [Yes24](https://www.yes24.com/product/goods/203297514) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
 | 《피클 100배 활용하기: AI 비서 활용법 120》 | ₩5,000 | [Upaper](https://aiinnovationstudio.upaper.kr/content/1234993) · [Yes24](https://www.yes24.com/product/goods/207289548) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) · [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=411206053) |
 
+**免费试听：** 13 部 AI 有声书（Claude、GPT & Codex、n8n、Gemini Omni）的 90 秒片段，六种语言，无需注册即可播放 — **[lsszz2100.github.io/audiobooks](https://lsszz2100.github.io/audiobooks/)** · 完整版见 [Gumroad](https://ranker41.gumroad.com/) 和 [itch.io](https://aiinnovationstudio.itch.io/)。
+
 ## 技术栈
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -133,6 +135,6 @@ WikiDocs 的书籍可免费在线阅读；电子书（PDF·EPUB）在 WikiDocs�
 
 ## 其他位置
 
-[网站](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+[网站](https://vibecodingschool.cloud) · [YouTube · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [LinkedIn](https://www.linkedin.com/in/soulai/) · [Telegram](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io) · [试试 Pickle — 个人 AI 助手](https://pickle.com/i/DTPK7SW3)
 
 <sub>欢迎在开发者教育、AI 工具和韩语技术内容方面合作。合作联系：**founder@vibecodingschool.cloud** 或上述仓库的 GitHub Issue。</sub>

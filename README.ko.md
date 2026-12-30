@@ -120,6 +120,8 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 | 《말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩》 | 6,000원 | [위키독스](https://wikidocs.net/book/22421) · [예스24](https://www.yes24.com/product/goods/203297514) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013916286) |
 | 《피클 100배 활용하기: AI 비서 활용법 120》 | 5,000원 | [유페이퍼](https://aiinnovationstudio.upaper.kr/content/1234993) · [예스24](https://www.yes24.com/product/goods/207289548) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013993781) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=411206053) |
 
+**무료 미리듣기:** AI 오디오북 13종(Claude, GPT & Codex, n8n, Gemini Omni)의 90초 샘플을 6개 언어로 가입 없이 바로 들어볼 수 있습니다 — **[lsszz2100.github.io/audiobooks](https://lsszz2100.github.io/audiobooks/)** · 전체 음원은 [Gumroad](https://ranker41.gumroad.com/)·[itch.io](https://aiinnovationstudio.itch.io/).
+
 ## 기술 스택
 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -133,6 +135,6 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 
 ## 다른 곳에서
 
-[웹사이트](https://vibecodingschool.cloud) · [유튜브 · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [링크드인](https://www.linkedin.com/in/soulai/) · [텔레그램](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io)
+[웹사이트](https://vibecodingschool.cloud) · [유튜브 · 옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) · [링크드인](https://www.linkedin.com/in/soulai/) · [텔레그램](https://t.me/aiinnovationstudio) · [GitHub Pages](https://lsszz2100.github.io) · [피클 써보기 — 개인 AI 비서](https://pickle.com/i/DTPK7SW3)
 
 <sub>개발자 교육, AI 도구, 한국어 기술 콘텐츠 협업을 환영합니다. 파트너십: **founder@vibecodingschool.cloud** 또는 위 저장소의 GitHub 이슈.</sub>
