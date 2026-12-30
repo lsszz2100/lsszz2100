@@ -7,7 +7,7 @@
 <sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
 ![公開リポジトリ](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
-![スター](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-436-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -25,20 +25,18 @@
 
 ## 新着 · 2026年12月
 
-**[skillweight](https://github.com/lsszz2100/skillweight)** — エージェントスキルは、一文字も入力する前にどれだけのコンテキストを使っているのでしょう。
-エージェントは起動時にインストールされた全スキルの `name` と `description` を読み、スキルが有効になったときに `SKILL.md` の本文を読みます。
-`skillweight` は各スキルを Agent Skills 仕様に照らして検証し、起動メタデータをトークン予算と比べ、同じプロンプトを取り合うほど重なる説明を示します。標準ライブラリだけで動く 1 ファイルです。0.3.0 でオンデマンドで読む参照ファイルの重さ（`Refs` 列）、本文の重複（`W055`）・未参照ファイル（`W056`）のチェック、`--ignore GLOB` を追加し、ベースラインスナップショットと CI 用の `--max-growth` ゲートでコンテキスト費用のじりじりとした増加も止めます。
+**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — あなたの Agent Skill は本当に発火しているのでしょうか。スキルはエージェントが有効にして初めて役に立ち、その判断はほぼ説明文が背負っています。`skilltrigger` はラベル付きクエリを Claude Code（または任意の CLI）に投げ、スキルが呼ばれた割合を数え、クエリごとの PASS/FAIL を出します。結果はそのまま CI へ渡せます：`--md FILE` は GitHub Actions のジョブサマリー用 Markdown レポート（`--compare` 指定時は基準との差分も）、`--badge FILE` は shields.io エンドポイント JSON バッジを書きます。依存なし、テスト 71 件、Python 3.9–3.13 の CI。
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skillweight
-skillweight ~/.claude/skills --budget 2000
-skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 25
+pipx install git+https://github.com/lsszz2100/skilltrigger
+skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
 ```
 
 | 新しいリリース | 内容 |
 | --- | --- |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 108 件、Python 3.9–3.13 の CI。 |
-| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 59 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行と `--save`・`--compare` の基準比較。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 71 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行、`--save`・`--compare` の基準比較、CI 出力（`--md` の Markdown レポート、`--badge` の shields.io エンドポイントバッジ）。 |
+| **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | コマンド 1 行で出典を追跡できる韓国語の市場調査ブリーフ（Markdown＋任意で MP3 ナレーション）を You.com Search・Nimble Search/Extract・Murf TTS で作ります。抽出型なので引用が作り話にならず、`--max-per-domain`・`--exclude-domain`・`--diff` のマニフェスト比較があります。テスト 38 件。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更 — コミット範囲は `--range`、`HEAD` の全ファイルは `--all` — から認証情報パターンと個人情報を、一致値を出力せずに検査します。`--install-hook` のコミット前フック、テスト 34 件。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します：週・月集計、前期間との比較、CSV 書き出しに対応。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
@@ -52,6 +50,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skilltrigger v0.4.0** | CI 出力：`--md FILE` で Markdown レポート（要約・クエリ表・発火しなかったクエリ、`--compare` 時は基準との差分、`-` なら stdout）、`--badge FILE` で 5 段階の色帯を持つ shields.io エンドポイント JSON バッジ。テスト 71 件、Python 3.9–3.13 の CI 合格。 |
+| **research-brief-kit v0.2.0** | 出典フィルタが抽出より先に動作 — `--max-per-domain N` はホストごとの上限、`--exclude-domain LIST` はサブドメインごと除外 — し、`--diff PREV.json` は前回のブリーフと比べて増えた・消えた出典を書き出します。テスト 38 件、Python 3.11–3.12 の CI 合格。 |
+| **gyeol · 発表時間の予測** | 発表者ノートから全体・スライド別の話す時間を見積もり、目標時間と比べます。4 言語のドキュメント。 |
+| **Nuri · タスク履歴の検索** | 保存されたタスクを検索し、状態で絞り込み、今週の活動要約を表示します。 |
 | **skillweight v0.3.0** | オンデマンドで読む参照ファイルの重さ（`Refs` 列）、本文の重複（`W055`）・未参照ファイル（`W056`）のチェック、スキルを除外する `--ignore GLOB`。テスト 108 件、Python 3.9–3.13 の CI 合格。 |
 | **release-scope v0.3.0** | `--range A..B` でブランチ・PR の変更ファイルを末尾コミットのツリーから検査、`--all` で `HEAD` の追跡ファイル全体を検査、`--install-hook` のコミット前フック。テスト 34 件。 |
 | **kshorts-studio · Hook Doctor** | 台本エディターが最初の文・好奇心・具体性・分量・息継ぎ・行動喚起の 6 項目でフックを点数と S–D 評価で診断し、要点のヒントを出します。4 言語のドキュメント更新。 |
@@ -72,7 +74,7 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | AI 時代の実践セキュリティ課程：75 セクション、526 章、4,375 問のブラウザ端末 CTF ウォーゲーム。 |
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
-| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
+| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 認定試験のガイドと練習問題。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 韓国語デッキのための AI プレゼンテーションスタジオ — 調査済みスライド、発表原稿、216 テーマ、PPTX/PDF/HTML/MP4 書き出し。 |

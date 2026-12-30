@@ -7,7 +7,7 @@
 <sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
 
 ![公开仓库](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
-![星标](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
+![星标](https://img.shields.io/badge/stars-436-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -25,20 +25,18 @@
 
 ## 新动态 · 2026 年 12 月
 
-**[skillweight](https://github.com/lsszz2100/skillweight)** — 在你输入一个字之前，你的 Agent Skills 已经占用了多少上下文？
-启动时 agent 会读取每个已安装 skill 的 `name` 和 `description`，激活时再读取 `SKILL.md` 正文。
-`skillweight` 按 Agent Skills 规范校验每个 skill，将启动元数据与 token 预算比较，并标出重叠到会争夺同一类提示的描述。仅用标准库的单个文件。0.3.0 新增按需读取的引用文件权重（`Refs` 列）、正文重复（`W055`）与未引用文件（`W056`）检查、`--ignore GLOB`，并用基线快照与 CI 用的 `--max-growth` 关卡防止上下文成本悄悄上涨。
+**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — 你的 Agent Skill 真的被触发了吗？技能只有在 agent 激活它时才有用，而这个决定几乎全压在描述文字上。`skilltrigger` 把带标签的查询交给 Claude Code（或任意 CLI），统计技能被调用的比例，并给出每条查询的 PASS/FAIL。现在结果可以直接送进 CI：`--md FILE` 写出 GitHub Actions 步骤摘要用的 Markdown 报告（带 `--compare` 时附上相对基线的变化），`--badge FILE` 写出 shields.io endpoint JSON 徽章。无依赖，71 项测试，Python 3.9–3.13 CI。
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skillweight
-skillweight ~/.claude/skills --budget 2000
-skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 25
+pipx install git+https://github.com/lsszz2100/skilltrigger
+skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
 ```
 
 | 最新发布 | 功能 |
 | --- | --- |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动·正文·引用 token 估算（`Refs`）、描述与正文重叠检查、未引用文件检查，以及基线快照关卡（`--baseline`、`--max-growth`）。无依赖，108 项测试，Python 3.9–3.13 CI。 |
-| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，59 项测试，Python 3.9–3.13 CI。`--jobs N` 并行运行与 `--save`、`--compare` 基准比较。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，71 项测试，Python 3.9–3.13 CI。`--jobs N` 并行运行、`--save`、`--compare` 基准比较，以及 CI 输出（`--md` Markdown 报告、`--badge` shields.io endpoint 徽章）。 |
+| **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | 一条命令生成有出处的韩语市场调研简报（Markdown，可选 MP3 语音）——由 You.com Search、Nimble Search/Extract 与 Murf TTS 驱动。抽取式，不会编造引用；支持 `--max-per-domain`、`--exclude-domain` 与 `--diff` 清单比较。38 项测试。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更——提交范围用 `--range`，`HEAD` 全部文件用 `--all`——中的凭据模式和个人信息，且不打印匹配到的值。`--install-hook` 提交前钩子，34 项测试。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | 仅用本地日志查看 Claude Code 与 Codex CLI 的 token 用量：周/月汇总、与上一周期比较、CSV 导出。 |
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
@@ -52,6 +50,10 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 
 | | |
 | --- | --- |
+| **skilltrigger v0.4.0** | CI 输出：`--md FILE` 写出 Markdown 报告（摘要、查询表、漏触发，带 `--compare` 时还有相对基线的变化；`-` 输出到 stdout），`--badge FILE` 写出五档颜色的 shields.io endpoint JSON 徽章。71 项测试，Python 3.9–3.13 CI 通过。 |
+| **research-brief-kit v0.2.0** | 来源筛选先于抽取执行——`--max-per-domain N` 限制每个主机数量，`--exclude-domain LIST` 连同子域名一起排除——`--diff PREV.json` 与上一次简报比较并列出新增与消失的来源。38 项测试，Python 3.11–3.12 CI 通过。 |
+| **gyeol · 演讲时间预测** | 根据演讲者备注估算总时长与每页时长，并与目标时间比较。四语言文档。 |
+| **Nuri · 任务记录搜索** | 搜索已保存的任务、按状态筛选，并查看本周活动摘要。 |
 | **skillweight v0.3.0** | 按需读取的引用文件权重（`Refs` 列）、正文重复（`W055`）与未引用文件（`W056`）检查、跳过技能的 `--ignore GLOB`。108 项测试，Python 3.9–3.13 CI 通过。 |
 | **release-scope v0.3.0** | `--range A..B` 从末端提交的树检查分支或 PR 改动的文件，`--all` 检查 `HEAD` 跟踪的全部文件，`--install-hook` 提交前钩子。34 项测试。 |
 | **kshorts-studio · Hook Doctor** | 脚本编辑器按首句、好奇心、具体性、篇幅、呼吸、行动号召 6 项为开头钩子评分并给出 S–D 等级和首要提示。四语言文档更新。 |
@@ -72,7 +74,7 @@ skillweight ~/.claude/skills --baseline skillweight-baseline.json --max-growth 2
 | --- | ---: | --- |
 | **[VibeHacking](https://github.com/lsszz2100/VibeHacking)** | 107 | AI 时代实战安全课程：75 个章节、526 篇、4,375 关浏览器终端 CTF 靶场。 |
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。项目库支持按状态（已完成 · 已预约 · 已发布）与时长筛选、汇总与 CSV 导出；CI 在 Node 20/22 上运行 462 项功能测试。 |
-| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 68 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
+| **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 写给从未打开过终端的人的 Codex 实战指南。 |
 | **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 认证考试指南与练习题。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 面向韩语演示文稿的 AI 工作室 — 调研过的幻灯片、演讲脚本、216 套主题、PPTX/PDF/HTML/MP4 导出。 |
