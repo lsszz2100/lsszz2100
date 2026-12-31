@@ -25,16 +25,16 @@
 
 ## 新动态 · 2026 年 12 月
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — 你的 Agent Skill 真的被触发了吗？技能只有在 agent 激活它时才有用，而这个决定几乎全压在描述文字上。`skilltrigger` 把带标签的查询交给 Claude Code（或任意 CLI），统计技能被调用的比例，并给出每条查询的 PASS/FAIL。现在结果可以直接送进 CI：`--md FILE` 写出 GitHub Actions 步骤摘要用的 Markdown 报告（带 `--compare` 时附上相对基线的变化），`--badge FILE` 写出 shields.io endpoint JSON 徽章。无依赖，71 项测试，Python 3.9–3.13 CI。
+**[skillweight](https://github.com/lsszz2100/skillweight)** — 你的 Agent Skills 在你敲下第一个字之前就占用了多少上下文？`skillweight` 扫描每个 `SKILL.md`，对照 Agent Skills 规范检查 frontmatter，估算启动、激活与引用 token，并标出重叠的描述与重复的正文——现在还可用 `--sarif FILE` 写出 GitHub 代码扫描用的 SARIF 2.1.0 日志，让每条发现都成为拉取请求上的注解。无依赖，117 项测试，Python 3.9–3.13 CI。
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --sarif skillweight.sarif
 ```
 
 | 最新发布 | 功能 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动·正文·引用 token 估算（`Refs`）、描述与正文重叠检查、未引用文件检查，以及基线快照关卡（`--baseline`、`--max-growth`）。无依赖，108 项测试，Python 3.9–3.13 CI。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动·正文·引用 token 估算（`Refs`）、描述与正文重叠检查、未引用文件检查，基线快照关卡（`--baseline`、`--max-growth`），以及 GitHub 代码扫描用的 SARIF 2.1.0 报告（`--sarif`）。无依赖，117 项测试，Python 3.9–3.13 CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，71 项测试，Python 3.9–3.13 CI。`--jobs N` 并行运行、`--save`、`--compare` 基准比较，以及 CI 输出（`--md` Markdown 报告、`--badge` shields.io endpoint 徽章）。 |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | 一条命令生成有出处的韩语市场调研简报（Markdown，可选 MP3 语音）——由 You.com Search、Nimble Search/Extract 与 Murf TTS 驱动。抽取式，不会编造引用；支持 `--max-per-domain`、`--exclude-domain` 与 `--diff` 清单比较。38 项测试。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 发布前检查暂存的 Git 变更——提交范围用 `--range`，`HEAD` 全部文件用 `--all`——中的凭据模式和个人信息，且不打印匹配到的值。`--install-hook` 提交前钩子，34 项测试。 |
@@ -42,7 +42,7 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 韩语博客写作助手：AI 草稿、封面缩略图、定时发布。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 从安装到上下文工程的 17 章韩语课程，含测验和练习场。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | 无依赖的 Grok API Python 工具包：流式输出、保证 schema 的 JSON、实时网页与 X 搜索、图像理解（`--image`）、CLI、MCP 服务器。 |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | 基于 LangChain Deep Agents 的补助金与竞赛资格助理：规则闸门、原文引用校验、批准后邮件、答案集评估、iCalendar 截止日历导出（67 项测试，CI）。 |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | 基于 LangChain Deep Agents 的补助金与竞赛资格助理：规则闸门、原文引用校验、批准后邮件、答案集评估、CSV · JSON · iCalendar 导出（75 项测试，CI）。 |
 
 <sub>所有工具都提供英语、韩语、日语和简体中文文档。</sub>
 
@@ -50,6 +50,8 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 
 | | |
 | --- | --- |
+| **skillweight v0.4.0** | `--sarif FILE` 写出 GitHub 代码扫描用的 SARIF 2.1.0 日志：每条发现一条结果（`ruleId`、级别、消息、`SKILL.md` 路径），规则列表只含本次扫描出现的代码；`--sarif -` 输出到 stdout。117 项测试，Python 3.9–3.13 CI 通过。 |
+| **nunchi-agent · JSON 导出** | `GET /export.json` 把仪表盘筛选、排序后的结果以结构化 JSON 返回——`exported_at`、`count`、`total`、当前 `filters`，以及每条记录的决定、截止日期（已反映延期检测）、审批状态与引用数。75 项测试。 |
 | **skilltrigger v0.4.0** | CI 输出：`--md FILE` 写出 Markdown 报告（摘要、查询表、漏触发，带 `--compare` 时还有相对基线的变化；`-` 输出到 stdout），`--badge FILE` 写出五档颜色的 shields.io endpoint JSON 徽章。71 项测试，Python 3.9–3.13 CI 通过。 |
 | **research-brief-kit v0.2.0** | 来源筛选先于抽取执行——`--max-per-domain N` 限制每个主机数量，`--exclude-domain LIST` 连同子域名一起排除——`--diff PREV.json` 与上一次简报比较并列出新增与消失的来源。38 项测试，Python 3.11–3.12 CI 通过。 |
 | **gyeol · 演讲时间预测** | 根据演讲者备注估算总时长与每页时长，并与目标时间比较。四语言文档。 |

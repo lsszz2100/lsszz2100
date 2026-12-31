@@ -25,16 +25,16 @@
 
 ## 새 소식 · 2026년 12월
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — 내 에이전트 스킬은 실제로 켜지고 있을까요? 스킬은 에이전트가 활성화해야 도움이 되고, 그 결정은 설명문이 거의 전부를 짊어집니다. `skilltrigger`는 라벨을 붙인 질의를 Claude Code(또는 아무 CLI)에 돌려 스킬이 호출된 비율을 세고 질의별 PASS/FAIL을 냅니다. 이제 결과가 CI로 바로 갑니다: `--md FILE`은 GitHub Actions 작업 요약용 마크다운 보고서를(`--compare`를 주면 기준선 대비 변화까지), `--badge FILE`은 shields.io 엔드포인트 JSON 배지를 씁니다. 의존성 없음, 테스트 71개, Python 3.9–3.13 CI.
+**[skillweight](https://github.com/lsszz2100/skillweight)** — 에이전트 스킬은 한 글자도 입력하기 전에 얼마나 많은 컨텍스트를 쓰고 있을까요? `skillweight`는 모든 `SKILL.md`를 훑어 프런트매터를 Agent Skills 규격과 대조하고, 시작·활성화·참조 토큰을 추정하며, 겹치는 설명과 중복 본문을 표시합니다. 이제 `--sarif FILE`로 GitHub 코드 스캐닝용 SARIF 2.1.0 로그를 써서 각 발견 사항이 풀 리퀘스트 주석으로 올라갑니다. 의존성 없음, 테스트 117개, Python 3.9–3.13 CI.
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --sarif skillweight.sarif
 ```
 
 | 최신 릴리스 | 무엇을 하나요 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작·본문·참조 토큰 추정(`Refs`), 설명·본문 겹침 검사, 미참조 파일 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`). 의존성 없음, 테스트 108개, Python 3.9–3.13 CI. |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작·본문·참조 토큰 추정(`Refs`), 설명·본문 겹침 검사, 미참조 파일 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`), GitHub 코드 스캐닝용 SARIF 2.1.0 보고서(`--sarif`). 의존성 없음, 테스트 117개, Python 3.9–3.13 CI. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 트리거율 평가. 의존성 없음, 테스트 71개, Python 3.9–3.13 CI. `--jobs N` 병렬 실행, `--save`·`--compare` 기준선 비교, CI 출력(`--md` 마크다운 보고서, `--badge` shields.io 엔드포인트 배지). |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | 명령 하나로 출처를 추적할 수 있는 한국어 시장조사 브리핑(Markdown + 선택 MP3 내레이션)을 You.com Search·Nimble Search/Extract·Murf TTS로 만듭니다. 추출형이라 인용이 지어지지 않으며 `--max-per-domain`·`--exclude-domain`·`--diff` 매니페스트 비교가 있습니다. 테스트 38개. |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 배포 전 스테이징된 Git 변경 — 커밋 범위는 `--range`, `HEAD` 전체 트리는 `--all` — 에서 자격증명 패턴과 개인정보를, 일치값을 출력하지 않고 검사합니다. `--install-hook` 커밋 전 훅, 테스트 34개. |
@@ -42,7 +42,7 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows용 한국어 블로그 작성 보조: AI 초안, 커버 썸네일, 예약 발행. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | 설치부터 컨텍스트 엔지니어링까지 17챕터, 퀴즈와 놀이터가 있는 한국어 강의. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API용 의존성 없는 Python 툴킷: 스트리밍, 스키마 보장 JSON, 실시간 웹·X 검색, 이미지 이해(`--image`), CLI, MCP 서버. |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents 기반 지원사업·공모전 자격 판정 비서: 규칙 관문, 원문 인용 검증, 승인 후 메일, 정답셋 평가, iCalendar 마감 내보내기(테스트 67개, CI). |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents 기반 지원사업·공모전 자격 판정 비서: 규칙 관문, 원문 인용 검증, 승인 후 메일, 정답셋 평가, CSV·JSON·iCalendar 내보내기(테스트 75개, CI). |
 
 <sub>모든 도구에 영어·한국어·일본어·중국어 문서가 있습니다.</sub>
 
@@ -50,6 +50,8 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 
 | | |
 | --- | --- |
+| **skillweight v0.4.0** | `--sarif FILE`이 GitHub 코드 스캐닝용 SARIF 2.1.0 로그를 씁니다: 발견 사항마다 결과 하나(`ruleId`, 등급, 메시지, `SKILL.md` 경로), 규칙 목록은 이번 스캔에서 나온 코드만. `--sarif -`은 표준 출력. 테스트 117개, Python 3.9–3.13 CI 통과. |
+| **nunchi-agent · JSON 내보내기** | `GET /export.json`이 대시보드의 필터·정렬 결과를 구조화 JSON으로 돌려줍니다 — `exported_at`, `count`, `total`, 적용된 `filters`, 기록마다 판단·마감(연장 감지 반영)·승인 상태·인용 수. 테스트 75개. |
 | **skilltrigger v0.4.0** | CI 출력: `--md FILE`로 마크다운 보고서(요약·질의 표·못 켜진 질의, `--compare` 시 기준선 대비 변화, `-`이면 stdout), `--badge FILE`로 5단계 색 구간의 shields.io 엔드포인트 JSON 배지. 테스트 71개, Python 3.9–3.13 CI 통과. |
 | **research-brief-kit v0.2.0** | 출처 필터가 발췌보다 먼저 동작 — `--max-per-domain N`은 호스트당 상한, `--exclude-domain LIST`는 하위 도메인까지 제외 — 이고 `--diff PREV.json`은 이전 브리핑과 비교해 새·빠진 출처를 적어 줍니다. 테스트 38개, Python 3.11–3.12 CI 통과. |
 | **gyeol · 발표 시간 예측** | 발표자 노트로 전체·장별 말하기 시간을 예상하고 목표 시간과 비교합니다. 4개 국어 문서. |

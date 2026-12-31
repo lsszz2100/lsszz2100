@@ -25,16 +25,16 @@
 
 ## 新着 · 2026年12月
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — あなたの Agent Skill は本当に発火しているのでしょうか。スキルはエージェントが有効にして初めて役に立ち、その判断はほぼ説明文が背負っています。`skilltrigger` はラベル付きクエリを Claude Code（または任意の CLI）に投げ、スキルが呼ばれた割合を数え、クエリごとの PASS/FAIL を出します。結果はそのまま CI へ渡せます：`--md FILE` は GitHub Actions のジョブサマリー用 Markdown レポート（`--compare` 指定時は基準との差分も）、`--badge FILE` は shields.io エンドポイント JSON バッジを書きます。依存なし、テスト 71 件、Python 3.9–3.13 の CI。
+**[skillweight](https://github.com/lsszz2100/skillweight)** — あなたの Agent Skills は、一文字も入力する前にどれだけのコンテキストを使っているのでしょうか。`skillweight` はすべての `SKILL.md` を走査し、フロントマターを Agent Skills 仕様と照合し、起動・有効化・参照のトークンを推定し、重なる説明と重複した本文を指摘します。さらに `--sarif FILE` で GitHub コードスキャン用の SARIF 2.1.0 ログを書き出すので、各指摘がプルリクエストのアノテーションとして表示されます。依存なし、テスト 117 件、Python 3.9–3.13 の CI。
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --sarif skillweight.sarif
 ```
 
 | 新しいリリース | 内容 |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）。依存なし、テスト 108 件、Python 3.9–3.13 の CI。 |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）、GitHub コードスキャン用 SARIF 2.1.0 レポート（`--sarif`）。依存なし、テスト 117 件、Python 3.9–3.13 の CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 71 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行、`--save`・`--compare` の基準比較、CI 出力（`--md` の Markdown レポート、`--badge` の shields.io エンドポイントバッジ）。 |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | コマンド 1 行で出典を追跡できる韓国語の市場調査ブリーフ（Markdown＋任意で MP3 ナレーション）を You.com Search・Nimble Search/Extract・Murf TTS で作ります。抽出型なので引用が作り話にならず、`--max-per-domain`・`--exclude-domain`・`--diff` のマニフェスト比較があります。テスト 38 件。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更 — コミット範囲は `--range`、`HEAD` の全ファイルは `--all` — から認証情報パターンと個人情報を、一致値を出力せずに検査します。`--install-hook` のコミット前フック、テスト 34 件。 |
@@ -42,7 +42,7 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 | **[autolog](https://github.com/lsszz2100/autolog)** | Windows 向け韓国語ブログ作成アシスタント：AI 下書き、カバーサムネイル、予約投稿。 |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | インストールからコンテキストエンジニアリングまで 17 章、クイズとプレイグラウンド付きの韓国語講座。 |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Grok API 用の依存なし Python ツールキット：ストリーミング、スキーマ保証 JSON、リアルタイムのウェブ・X 検索、画像理解（`--image`）、CLI、MCP サーバー。 |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価、iCalendar 締切エクスポート（テスト 67 件、CI）。 |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | LangChain Deep Agents ベースの補助金・コンテスト資格アシスタント：ルールゲート、原文引用の検証、承認後のメール、正解セット評価、CSV・JSON・iCalendar エクスポート（テスト 75 件、CI）。 |
 
 <sub>すべてのツールに英語・韓国語・日本語・中国語のドキュメントがあります。</sub>
 
@@ -50,6 +50,8 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 
 | | |
 | --- | --- |
+| **skillweight v0.4.0** | `--sarif FILE` が GitHub コードスキャン用の SARIF 2.1.0 ログを書き出します：指摘ごとに結果 1 件（`ruleId`、レベル、メッセージ、`SKILL.md` のパス）、ルール一覧は走査で見つかったコードのみ。`--sarif -` は標準出力。テスト 117 件、Python 3.9–3.13 の CI 合格。 |
+| **nunchi-agent · JSON エクスポート** | `GET /export.json` がダッシュボードのフィルター・並び順の結果を構造化 JSON で返します — `exported_at`、`count`、`total`、適用した `filters`、記録ごとの判定・締切（延長検出を反映）・承認状態・引用数。テスト 75 件。 |
 | **skilltrigger v0.4.0** | CI 出力：`--md FILE` で Markdown レポート（要約・クエリ表・発火しなかったクエリ、`--compare` 時は基準との差分、`-` なら stdout）、`--badge FILE` で 5 段階の色帯を持つ shields.io エンドポイント JSON バッジ。テスト 71 件、Python 3.9–3.13 の CI 合格。 |
 | **research-brief-kit v0.2.0** | 出典フィルタが抽出より先に動作 — `--max-per-domain N` はホストごとの上限、`--exclude-domain LIST` はサブドメインごと除外 — し、`--diff PREV.json` は前回のブリーフと比べて増えた・消えた出典を書き出します。テスト 38 件、Python 3.11–3.12 の CI 合格。 |
 | **gyeol · 発表時間の予測** | 発表者ノートから全体・スライド別の話す時間を見積もり、目標時間と比べます。4 言語のドキュメント。 |

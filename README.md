@@ -25,16 +25,16 @@
 
 ## New · December 2026
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — does your Agent Skill actually fire? A skill only helps when the agent activates it, and the description carries almost the whole load. `skilltrigger` runs labelled queries through Claude Code (or any CLI), counts how often the skill was invoked and reports a trigger rate and PASS/FAIL per query — now straight to your CI too: `--md FILE` writes a Markdown report for a GitHub Actions step summary (with the baseline delta when `--compare` is given) and `--badge FILE` writes a shields.io endpoint JSON badge. Zero dependencies, 71 tests, CI on Python 3.9–3.13.
+**[skillweight](https://github.com/lsszz2100/skillweight)** — how much context do your Agent Skills cost before you type a word? `skillweight` scans every `SKILL.md`, checks the frontmatter against the Agent Skills specification, estimates startup / activation / reference tokens and flags overlapping descriptions and duplicate bodies — now with `--sarif FILE` it writes a SARIF 2.1.0 log for GitHub code scanning, so each finding lands as a pull-request annotation. Zero dependencies, 117 tests, CI on Python 3.9–3.13.
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badge badge.json --fail-under 0.9
+pipx install git+https://github.com/lsszz2100/skillweight
+skillweight ~/.claude/skills --sarif skillweight.sarif
 ```
 
 | Fresh release | What it does |
 | --- | --- |
-| **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup / body / reference token estimates (`Refs`), description and body overlap, unreferenced-file check, and a baseline snapshot gate (`--baseline`, `--max-growth`). Zero dependencies, 108 tests, CI on Python 3.9–3.13. |
+| **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup / body / reference token estimates (`Refs`), description and body overlap, unreferenced-file check, a baseline snapshot gate (`--baseline`, `--max-growth`), and a SARIF 2.1.0 report for GitHub code scanning (`--sarif`). Zero dependencies, 117 tests, CI on Python 3.9–3.13. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 71 tests, CI on Python 3.9–3.13; `--jobs N` parallel runs, `--save`/`--compare` baselines, and CI outputs (`--md` Markdown report, `--badge` shields.io endpoint badge). |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | One command → a sourced Korean market-research brief (Markdown + optional MP3 narration) from You.com Search, Nimble Search/Extract and Murf TTS. Extractive, so no citation is invented; `--max-per-domain`, `--exclude-domain` and `--diff` manifest comparison. 38 tests. |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | Inspects staged Git changes — or a commit range with `--range`, the whole `HEAD` tree with `--all` — for credential patterns and personal data, without printing the matched value. Pre-commit hook via `--install-hook`, 34 tests. |
@@ -42,7 +42,7 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 | **[autolog](https://github.com/lsszz2100/autolog)** | Korean blog writing assistant for Windows: AI drafts, cover thumbnails, scheduled publishing. |
 | **[claude-code-master-class](https://github.com/lsszz2100/claude-code-master-class)** | Korean course on disk: 17 chapters from install to context engineering, with quizzes and a playground. |
 | **[grok-builders-kit](https://github.com/lsszz2100/grok-builders-kit)** | Zero-dependency Python toolkit for the Grok API: streaming, schema-guaranteed JSON, live web/X search, image understanding (`--image`), CLI, MCP server. |
-| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quoted checks, approval-gated email draft, gold-set evaluation, iCalendar deadline export (67 tests, CI). |
+| **[nunchi-agent](https://github.com/lsszz2100/nunchi-agent)** | Grant and competition eligibility agent on LangChain Deep Agents: rule gate, quoted checks, approval-gated email draft, gold-set evaluation, CSV · JSON · iCalendar exports (75 tests, CI). |
 
 <sub>Every tool ships with English, Korean, Japanese and Simplified Chinese documentation.</sub>
 
@@ -50,6 +50,8 @@ skilltrigger my-skill --compare baseline.json --md "$GITHUB_STEP_SUMMARY" --badg
 
 | | |
 | --- | --- |
+| **skillweight v0.4.0** | `--sarif FILE` writes a SARIF 2.1.0 log for GitHub code scanning: one result per finding (`ruleId`, level, message, `SKILL.md` path) and a rules block limited to the codes the scan reported; `--sarif -` prints it to stdout. 117 tests, CI green on Python 3.9–3.13. |
+| **nunchi-agent · JSON export** | `GET /export.json` returns the dashboard's filtered, sorted rows as structured JSON — `exported_at`, `count`, `total`, active `filters`, and per-run decision, deadline (after a detected extension), approval status and quote counts. 75 tests. |
 | **skilltrigger v0.4.0** | CI outputs: `--md FILE` writes a Markdown report (summary, query table, misses, baseline delta with `--compare`; `-` for stdout) and `--badge FILE` writes a shields.io endpoint JSON badge with five color bands. 71 tests, CI green on Python 3.9–3.13. |
 | **research-brief-kit v0.2.0** | Source filters run before extraction — `--max-per-domain N` caps one host, `--exclude-domain LIST` drops domains with their subdomains — and `--diff PREV.json` adds a "changed since previous brief" section listing new and gone sources. 38 tests, CI green on Python 3.11–3.12. |
 | **gyeol · talk-time estimate** | Estimates total and per-slide speaking time from speaker notes and compares the total with your target; docs in four languages. |
