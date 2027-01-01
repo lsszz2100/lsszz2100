@@ -7,7 +7,7 @@
 <sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
 ![公開リポジトリ](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
-![スター](https://img.shields.io/badge/stars-436-1f6feb?style=flat-square)
+![スター](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
@@ -23,19 +23,19 @@
 
 ---
 
-## 新着 · 2026年12月
+## 新着 · 2027年1月
 
-**[skillweight](https://github.com/lsszz2100/skillweight)** — あなたの Agent Skills は、一文字も入力する前にどれだけのコンテキストを使っているのでしょうか。`skillweight` はすべての `SKILL.md` を走査し、フロントマターを Agent Skills 仕様と照合し、起動・有効化・参照のトークンを推定し、重なる説明と重複した本文を指摘します。さらに `--sarif FILE` で GitHub コードスキャン用の SARIF 2.1.0 ログを書き出すので、各指摘がプルリクエストのアノテーションとして表示されます。依存なし、テスト 117 件、Python 3.9–3.13 の CI。
+**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — あなたの Agent Skill は本当に発火しているのか。`skilltrigger` はラベル付きのクエリをエージェントに投げ、スキルが何回呼ばれたかを数え、クエリごとの発火率と PASS/FAIL を返します。いまは `--suggest` が単語単位の説明診断を加えます — 発火しなかったクエリが使うのに説明にない単語、誤って発火したクエリがすでに説明と共有する単語、複数のクエリで繰り返された単語です。依存なし、テスト 84 件、Python 3.9–3.13 の CI。
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skillweight
-skillweight ~/.claude/skills --sarif skillweight.sarif
+pipx install git+https://github.com/lsszz2100/skilltrigger
+skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 ```
 
 | 新しいリリース | 内容 |
 | --- | --- |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）、GitHub コードスキャン用 SARIF 2.1.0 レポート（`--sarif`）。依存なし、テスト 117 件、Python 3.9–3.13 の CI。 |
-| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 71 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行、`--save`・`--compare` の基準比較、CI 出力（`--md` の Markdown レポート、`--badge` の shields.io エンドポイントバッジ）。 |
+| **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 84 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行、`--save`・`--compare` の基準比較、CI 出力（`--md` の Markdown レポート、`--badge` の shields.io エンドポイントバッジ）、`--suggest` の説明診断（発火しないクエリにない単語・誤発火クエリと重なる単語・繰り返された単語）。 |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | コマンド 1 行で出典を追跡できる韓国語の市場調査ブリーフ（Markdown＋任意で MP3 ナレーション）を You.com Search・Nimble Search/Extract・Murf TTS で作ります。抽出型なので引用が作り話にならず、`--max-per-domain`・`--exclude-domain`・`--diff` のマニフェスト比較があります。テスト 38 件。 |
 | **[release-scope](https://github.com/lsszz2100/release-scope)** | 公開前にステージ済みの Git 変更 — コミット範囲は `--range`、`HEAD` の全ファイルは `--all` — から認証情報パターンと個人情報を、一致値を出力せずに検査します。`--install-hook` のコミット前フック、テスト 34 件。 |
 | **[agentspend](https://github.com/lsszz2100/agentspend)** | ローカルログだけで Claude Code・Codex CLI のトークン使用量を表示します：週・月集計、前期間との比較、CSV 書き出しに対応。 |
@@ -50,6 +50,7 @@ skillweight ~/.claude/skills --sarif skillweight.sarif
 
 | | |
 | --- | --- |
+| **skilltrigger v0.5.0** | `--suggest` の説明診断：発火しなかったクエリには説明に出てこないクエリの単語（`missing: repo`）、誤発火したクエリには説明とすでに共有する単語（境界を書く場所）、2 件以上のクエリで繰り返された単語を示します。同じ内容が `--md` の `### Description diagnosis` 節と JSON レポートの `suggestions` オブジェクトに入ります。テスト 84 件、Python 3.9–3.13 の CI 合格。 |
 | **skillweight v0.4.0** | `--sarif FILE` が GitHub コードスキャン用の SARIF 2.1.0 ログを書き出します：指摘ごとに結果 1 件（`ruleId`、レベル、メッセージ、`SKILL.md` のパス）、ルール一覧は走査で見つかったコードのみ。`--sarif -` は標準出力。テスト 117 件、Python 3.9–3.13 の CI 合格。 |
 | **nunchi-agent · JSON エクスポート** | `GET /export.json` がダッシュボードのフィルター・並び順の結果を構造化 JSON で返します — `exported_at`、`count`、`total`、適用した `filters`、記録ごとの判定・締切（延長検出を反映）・承認状態・引用数。テスト 75 件。 |
 | **skilltrigger v0.4.0** | CI 出力：`--md FILE` で Markdown レポート（要約・クエリ表・発火しなかったクエリ、`--compare` 時は基準との差分、`-` なら stdout）、`--badge FILE` で 5 段階の色帯を持つ shields.io エンドポイント JSON バッジ。テスト 71 件、Python 3.9–3.13 の CI 合格。 |
@@ -78,7 +79,7 @@ skillweight ~/.claude/skills --sarif skillweight.sarif
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
-| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 45 | Claude architect 認定試験のガイドと練習問題。 |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 認定試験のガイドと練習問題。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 韓国語デッキのための AI プレゼンテーションスタジオ — 調査済みスライド、発表原稿、216 テーマ、PPTX/PDF/HTML/MP4 書き出し。 |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI ブラウザ：ページ読解、要約、並べて比べる回答。 |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 非開発者のための n8n 自動化レシピ。 |
