@@ -4,13 +4,14 @@
 
 **AI 安全 · AI Vibe Coding · AI 自动化讲师 · 技术作者 · 小而实用工具的构建者**
 
-<sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 课程 2 门 · 技术书 8 本 · Telegram 4,100 人社群</sub>
+<sub>编程与 IT 教学 13 年 · Google Play 应用 79 款 · Roblox 游戏 19 款已发布 · Udemy 2 门、Inflearn 3 门课程 · 技术书 8 本 · Telegram 4,100 人社群</sub>
 
 ![公开仓库](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
 ![星标](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Inflearn](https://img.shields.io/badge/Inflearn-3_courses-00c471?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
@@ -66,7 +67,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **release-scope v0.3.0** | `--range A..B` 从末端提交的树检查分支或 PR 改动的文件，`--all` 检查 `HEAD` 跟踪的全部文件，`--install-hook` 提交前钩子。34 项测试。 |
 | **kshorts-studio · Hook Doctor** | 脚本编辑器按首句、好奇心、具体性、篇幅、呼吸、行动号召 6 项为开头钩子评分并给出 S–D 等级和首要提示。四语言文档更新。 |
 | **agentspend v0.2.0** | Claude Code 与 Codex CLI 的 token 用量周/月汇总（`--by week\|month`）、上一周期比较（`--compare`）、CSV 导出（`--csv`）。 |
-| **Udemy** | 2026-12-23 两门 5 讲 "Claude Code" 课程（韩语、英语）获批上线，另有韩语 5 讲课程在 Inflearn 发布。 |
+| **课程** | Udemy 上两门 5 讲 "Claude Code" 课程（韩语、英语），Inflearn 上三门韩语课程：5 讲入门、5 讲技能与子代理，以及 2027-01-02 上线的 9 讲《用 Vibe Coding 发布一人服务》。 |
 | **Google Play** | 两个账号共 79 款 Android 应用在线 — Flutter、Kotlin、Godot，AdMob 变现与商店上架均自行完成。 |
 | **Roblox** | 19 款游戏已发布 — 免费游玩加少量 Robux 通行证。 |
 | **赞助与额度** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 额度 + extended Free 计划 · Reducto 15,000 额度 · ElevenLabs Voice Library · Cartesia 声音克隆。 |
@@ -96,7 +97,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **Google Play 应用 79 款** | 从构想到发布维护全程自办 — Flutter、Kotlin、Godot，含 AdMob 变现与商店上架。 |
 | **Roblox 游戏 19 款** | 带少量 Robux 通行证的免费游戏，通过每日流水线制作与更新。 |
 | **Telegram 4,100 订阅者** | [@aiinnovationstudio](https://t.me/aiinnovationstudio)，每天分享 AI 工具与开源项目。 |
-| **Udemy 课程 2 门** | *Claude Code in Practice*（英语）与 *클로드 코드 완전 입문*（韩语）— 各 5 讲，2026 年 12 月上线。 |
+| **5 门视频课程** | Udemy 两门（*Claude Code in Practice* 英语、*클로드 코드 완전 입문* 韩语）与 Inflearn 三门 — 41、32、67 分钟，每讲附教材与练习。链接见下方「写作与教学」。 |
 | **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 每分钟一个，面向小学生到长者的韩语 AI 讲解。 |
 | **LinkedIn 粉丝 6,700+** | 写给实践者的 AI 辅助开发文章（[in/soulai](https://www.linkedin.com/in/soulai/)）。 |
 | **技术书 8 本** | 在 WikiDocs 出版 —《GPT & Codex 100》《Claude 100》以及短视频制作与应用开发系列。 |
@@ -105,8 +106,8 @@ python3 -m unittest discover -s tests # 21 tests
 
 我在课堂里教编程、IT 与升学准备 13 年，现在做能听完的异步课程。内容都以有截止日期的初学者为准，所以上面的仓库也是从安装讲起，而不是从架构讲起。
 
-- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation*（英语）、*클로드 코드 완전 입문 — 설치부터 첫 자동화까지*（韩语），均已上线
-- **Inflearn** — *클로드 코드로 만드는 실전 자동화*（韩语 5 讲）
+- **Inflearn**（韩语）— [클로드 코드 완전 입문 — 설치부터 첫 자동화까지](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（5 讲，41 分钟）· [클로드 코드 2탄 — 스킬·서브에이전트로 나만의 AI 팀 만들기](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（5 讲，32 分钟）· [바이브 코딩 1인 서비스 출시](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（9 讲，67 分钟 — 2027-01-02 上线）
+- **Udemy** — [Claude Code in Practice: From Setup to Daily Automation](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（英语，5 讲）· [클로드 코드 완전 입문](https://www.udemy.com/course/claude-code-beginner-automation/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（韩语，5 讲）· [클로드 코드 2탄](https://www.udemy.com/course/claude-code-skills-subagents/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（韩语，5 讲）
 - **Claude Code 大师课** — 17 章、测验、练习场、结业证书（[仓库](https://github.com/lsszz2100/claude-code-master-class)）
 - **AI 安全** — 既是教材也是靶场的 VibeHacking（[仓库](https://github.com/lsszz2100/VibeHacking)）
 - **Agent Skills** — 触发率评估 skilltrigger，上下文重量 skillweight（[仓库](https://github.com/lsszz2100/skilltrigger)）

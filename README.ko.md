@@ -4,13 +4,14 @@
 
 **AI 보안 · AI 바이브 코딩 · AI 자동화 강사 · 저술가 · 작고 쓸모 있는 도구를 만드는 사람**
 
-<sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 강의 2개 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
+<sub>프로그래밍·IT 교육 13년 · Google Play 앱 79종 · 로블록스 게임 19종 공개 · 유데미 2개·인프런 3개 강의 · 기술서 8권 · 텔레그램 4,100명 커뮤니티</sub>
 
 ![공개 저장소](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
 ![스타](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Inflearn](https://img.shields.io/badge/Inflearn-3_courses-00c471?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
@@ -66,7 +67,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **release-scope v0.3.0** | `--range A..B`로 브랜치·풀 리퀘스트의 바뀐 파일을 끝 커밋 트리에서 검사, `--all`로 `HEAD` 추적 파일 전체 검사, `--install-hook` 커밋 전 훅. 테스트 34개. |
 | **kshorts-studio · Hook Doctor** | 대본 편집기에서 첫 문장·호기심·구체성·분량·호흡·행동 유도 6항목으로 훅을 점수와 S–D 등급으로 진단하고 핵심 팁을 제시합니다. 4개 국어 문서 갱신. |
 | **agentspend v0.2.0** | Claude Code·Codex CLI 토큰 사용량 주·월 집계(`--by week\|month`), 직전 기간 비교(`--compare`), CSV 내보내기(`--csv`). |
-| **유데미** | 2026-12-23 「클로드 코드」 5강 과정 2개(한국어·영어) 승인·라이브, 인프런에 한국어 5강 과정 게시 중. |
+| **강의** | 유데미 「클로드 코드」 5강 2개(한국어·영어) 라이브, 인프런에 한국어 3개 — 5강 입문, 5강 스킬·서브에이전트, 2027-01-02 오픈한 9강 「바이브 코딩 1인 서비스 출시」. |
 | **Google Play** | 두 계정 합계 79종 앱 라이브 — Flutter·Kotlin·Godot, AdMob 수익화와 스토어 등록까지 직접. |
 | **로블록스** | 19종 게임 공개 — 무료 플레이에 소액 Robux 패스. |
 | **스폰서십·크레딧** | Sentry OSS Sponsored Business · Neon $250 AI Gateway 크레딧 + extended Free 플랜 · Reducto 15,000크레딧 · ElevenLabs Voice Library · Cartesia 음성 복제. |
@@ -96,7 +97,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **Google Play 앱 79종** | 기획부터 출시·유지보수까지 직접 — Flutter·Kotlin·Godot, AdMob 수익화와 스토어 등록까지. |
 | **로블록스 게임 19종** | 소액 Robux 패스를 붙인 무료 플레이 게임, 매일 파이프라인으로 제작·갱신. |
 | **텔레그램 구독자 4,100명** | [@aiinnovationstudio](https://t.me/aiinnovationstudio), 매일 AI 도구와 오픈소스를 전하는 채널. |
-| **유데미 강의 2개** | *Claude Code in Practice*(영어)와 *클로드 코드 완전 입문*(한국어) — 각 5강, 2026년 12월 라이브. |
+| **영상 강의 5개** | 유데미 2개(*Claude Code in Practice* 영어, *클로드 코드 완전 입문* 한국어), 인프런 3개 — 41분·32분·67분, 강의마다 교안과 실습 과제 포함. 링크는 아래 「저술과 강의」에. |
 | **유튜브** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 1분에 하나씩, 초등학생부터 어르신까지 위한 한국어 AI 설명. |
 | **링크드인 팔로워 6,700+** | 실무자를 위한 AI 활용 개발 글 ([in/soulai](https://www.linkedin.com/in/soulai/)). |
 | **기술서 8권** | 위키독스 — 《GPT & Codex 100》, 《Claude 100》, 쇼츠 제작과 앱 만들기 시리즈. |
@@ -105,8 +106,8 @@ python3 -m unittest discover -s tests # 21 tests
 
 프로그래밍·IT·입시를 13년 가르쳤고, 요즘은 끝까지 듣는 비동기 강의를 만듭니다. 마감이 있는 초급자를 기준으로 쓰기 때문에 위 저장소들도 아키텍처가 아니라 설치부터 시작합니다.
 
-- **유데미** — *Claude Code in Practice: From Setup to Daily Automation*(영어), *클로드 코드 완전 입문 — 설치부터 첫 자동화까지*(한국어), 둘 다 라이브
-- **인프런** — *클로드 코드로 만드는 실전 자동화*(한국어 5강)
+- **인프런** (한국어) — [클로드 코드 완전 입문 — 설치부터 첫 자동화까지](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (5강, 41분) · [클로드 코드 2탄 — 스킬·서브에이전트로 나만의 AI 팀 만들기](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (5강, 32분) · [바이브 코딩 1인 서비스 출시](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (9강, 67분 — 2027-01-02 오픈)
+- **유데미** — [Claude Code in Practice: From Setup to Daily Automation](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (영어, 5강) · [클로드 코드 완전 입문](https://www.udemy.com/course/claude-code-beginner-automation/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (한국어, 5강) · [클로드 코드 2탄](https://www.udemy.com/course/claude-code-skills-subagents/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (한국어, 5강)
 - **Claude Code 마스터 클래스** — 17챕터, 퀴즈, 놀이터, 수료증 ([저장소](https://github.com/lsszz2100/claude-code-master-class))
 - **AI 보안** — 강의 교재이자 워게임인 VibeHacking ([저장소](https://github.com/lsszz2100/VibeHacking))
 - **Agent Skills** — 트리거 평가 skilltrigger, 컨텍스트 무게 skillweight ([저장소](https://github.com/lsszz2100/skilltrigger))

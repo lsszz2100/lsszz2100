@@ -4,13 +4,14 @@
 
 **AI セキュリティ・AI バイブコーディング・AI 自動化の講師 · 技術書著者 · 小さく役に立つツールを作る人**
 
-<sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy コース 2 本 · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
+<sub>プログラミング・IT 教育 13 年 · Google Play アプリ 79 本 · Roblox ゲーム 19 本公開 · Udemy 2 本・Inflearn 3 本のコース · 技術書 8 冊 · Telegram 4,100 人のコミュニティ</sub>
 
 ![公開リポジトリ](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
 ![スター](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Inflearn](https://img.shields.io/badge/Inflearn-3_courses-00c471?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
@@ -66,7 +67,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **release-scope v0.3.0** | `--range A..B` でブランチ・PR の変更ファイルを末尾コミットのツリーから検査、`--all` で `HEAD` の追跡ファイル全体を検査、`--install-hook` のコミット前フック。テスト 34 件。 |
 | **kshorts-studio · Hook Doctor** | 台本エディターが最初の文・好奇心・具体性・分量・息継ぎ・行動喚起の 6 項目でフックを点数と S–D 評価で診断し、要点のヒントを出します。4 言語のドキュメント更新。 |
 | **agentspend v0.2.0** | Claude Code・Codex CLI のトークン使用量を週・月集計（`--by week\|month`）、前期間比較（`--compare`）、CSV 書き出し（`--csv`）。 |
-| **Udemy** | 2026-12-23、「Claude Code」5 講のコース 2 本（韓国語・英語）が承認・公開。Inflearn に韓国語 5 講を掲載中。 |
+| **コース** | Udemy に韓国語・英語の 5 講「Claude Code」コース 2 本、Inflearn に韓国語コース 3 本 — 5 講の入門、5 講のスキル・サブエージェント編、2027-01-02 公開の 9 講「バイブコーディングで 1 人サービスを出す」。 |
 | **Google Play** | 2 アカウント合計 79 本のアプリが公開中 — Flutter・Kotlin・Godot、AdMob 収益化とストア掲載まで自前で。 |
 | **Roblox** | 19 本のゲームを公開 — 無料プレイに少額の Robux パス。 |
 | **スポンサー・クレジット** | Sentry OSS Sponsored Business · Neon $250 AI Gateway クレジット + extended Free プラン · Reducto 15,000 クレジット · ElevenLabs Voice Library · Cartesia 音声クローン。 |
@@ -96,7 +97,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **Google Play アプリ 79 本** | 企画から公開・保守まで一貫 — Flutter・Kotlin・Godot、AdMob 収益化とストア掲載も自前で。 |
 | **Roblox ゲーム 19 本** | 少額 Robux パス付きの無料プレイ作品、日次パイプラインで制作・更新。 |
 | **Telegram 登録者 4,100 人** | [@aiinnovationstudio](https://t.me/aiinnovationstudio)、毎日 AI ツールとオープンソースを届けるチャンネル。 |
-| **Udemy コース 2 本** | *Claude Code in Practice*（英語）と *클로드 코드 완전 입문*（韓国語）— 各 5 講、2026 年 12 月公開。 |
+| **動画コース 5 本** | Udemy 2 本（*Claude Code in Practice* 英語、*클로드 코드 완전 입문* 韓国語）と Inflearn 3 本 — 41 分・32 分・67 分、各講に教材と演習付き。リンクは下の「執筆と講義」。 |
 | **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — 1 分に 1 つ、小学生から高齢者までの韓国語 AI 解説。 |
 | **LinkedIn フォロワー 6,700+** | 実務者向けの AI 活用開発の記事（[in/soulai](https://www.linkedin.com/in/soulai/)）。 |
 | **技術書 8 冊** | WikiDocs — 『GPT & Codex 100』『Claude 100』、ショート制作とアプリ開発のシリーズ。 |
@@ -105,8 +106,8 @@ python3 -m unittest discover -s tests # 21 tests
 
 プログラミング・IT・入試指導を 13 年。最近は最後まで聴ける非同期講座を作っています。締切のある初学者を前提に書くので、上のリポジトリもアーキテクチャではなくインストールから始まります。
 
-- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation*（英語）、*클로드 코드 완전 입문 — 설치부터 첫 자동화까지*（韓国語）、いずれも公開中
-- **Inflearn** — *클로드 코드로 만드는 실전 자동화*（韓国語 5 講）
+- **Inflearn**（韓国語）— [클로드 코드 완전 입문 — 설치부터 첫 자동화까지](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（5 講・41 分）・[클로드 코드 2탄 — 스킬·서브에이전트로 나만의 AI 팀 만들기](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（5 講・32 分）・[バイブコーディングで 1 人サービスを出す](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（9 講・67 分 — 2027-01-02 公開）
+- **Udemy** — [Claude Code in Practice: From Setup to Daily Automation](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（英語・5 講）・[클로드 코드 완전 입문](https://www.udemy.com/course/claude-code-beginner-automation/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（韓国語・5 講）・[클로드 코드 2탄](https://www.udemy.com/course/claude-code-skills-subagents/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102)（韓国語・5 講）
 - **Claude Code マスタークラス** — 17 章、クイズ、プレイグラウンド、修了証（[リポジトリ](https://github.com/lsszz2100/claude-code-master-class)）
 - **AI セキュリティ** — 教材とウォーゲームの VibeHacking（[リポジトリ](https://github.com/lsszz2100/VibeHacking)）
 - **Agent Skills** — トリガー評価の skilltrigger、コンテキスト重量の skillweight（[リポジトリ](https://github.com/lsszz2100/skilltrigger)）

@@ -4,13 +4,14 @@
 
 **AI Security, AI Vibe Coding, and AI Automation instructor · technical author · builder of small, useful tools**
 
-<sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy courses · 8 technical books · 4,100-person Telegram community</sub>
+<sub>13 years teaching programming and IT · 79 Android apps on Google Play · 19 Roblox games published · 2 Udemy + 3 Inflearn courses · 8 technical books · 4,100-person Telegram community</sub>
 
 ![Public repositories](https://img.shields.io/badge/open--source_repos-40-1f6feb?style=flat-square)
 ![Stars](https://img.shields.io/badge/stars-435-1f6feb?style=flat-square)
 ![Google Play](https://img.shields.io/badge/Google_Play-79_apps-34a853?style=flat-square)
 ![Roblox](https://img.shields.io/badge/Roblox-19_games-e2231a?style=flat-square)
 ![Udemy](https://img.shields.io/badge/Udemy-2_courses-a435f0?style=flat-square)
+![Inflearn](https://img.shields.io/badge/Inflearn-3_courses-00c471?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram-4%2C100-229ed9?style=flat-square)
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh.md)
@@ -66,7 +67,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **release-scope v0.3.0** | `--range A..B` reviews a branch or pull request from the end commit's tree, `--all` sweeps every file tracked in `HEAD` before a repo goes public, and `--install-hook` adds a pre-commit hook. 34 tests. |
 | **kshorts-studio · Hook Doctor** | The script editor now diagnoses a short's hook on six checks — first sentence, curiosity, specificity, length, breath and call to action — with a score, an S–D grade and the top tip. Docs in four languages updated. |
 | **agentspend v0.2.0** | Weekly and monthly totals (`--by week\|month`), previous-period comparison (`--compare`) and CSV export (`--csv`) for Claude Code and Codex CLI token usage. |
-| **Udemy** | Two 5-lecture "Claude Code" courses approved and live on 2026-12-23 — Korean and English — plus a 5-lecture Korean course on Inflearn. |
+| **Courses** | Two 5-lecture "Claude Code" courses on Udemy (Korean, English) and three Korean courses on Inflearn: the 5-lecture intro, a 5-lecture skills & subagents course, and the 9-lecture *Launching a One-Person Service with Vibe Coding* that opened on 2027-01-02. |
 | **Google Play** | 79 Android apps live across two accounts — Flutter, Kotlin and Godot titles, with AdMob monetisation and store listings done in-house. |
 | **Roblox** | 19 games published, free to play with small Robux passes. |
 | **Sponsorships & credits** | Sentry OSS Sponsored Business · Neon $250 AI Gateway credit + extended Free plan · Reducto 15,000 credits · ElevenLabs Voice Library · Cartesia voice clone. |
@@ -96,7 +97,7 @@ python3 -m unittest discover -s tests # 21 tests
 | **79** Android apps on Google Play | Built, published, and maintained end to end — Flutter, Kotlin, and Godot titles, with AdMob monetisation and store listing work done in-house. |
 | **19** Roblox games | Free-to-play experiences with small Robux passes, built and updated in a daily pipeline. |
 | **4,100** Telegram subscribers | [@aiinnovationstudio](https://t.me/aiinnovationstudio), a daily AI tooling and open-source channel. |
-| **2** Udemy courses | *Claude Code in Practice* (English) and *클로드 코드 완전 입문* (Korean) — 5 lectures each, live since December 2026. |
+| **5** video courses | Two on Udemy (*Claude Code in Practice*, English; *클로드 코드 완전 입문*, Korean) and three on Inflearn — 41, 32 and 67 minutes, each with lesson handouts. Links below. |
 | **YouTube** | [옆집 AI 형 Official](https://www.youtube.com/@nextdoor_ai_hyung) — AI explained in one minute per video, in Korean, for everyone from primary school to retirees. |
 | **6,700+** LinkedIn followers | Writing on AI-assisted development for a practitioner audience ([in/soulai](https://www.linkedin.com/in/soulai/)). |
 | **8** technical books | Published on WikiDocs — *GPT & Codex 100*, *Claude 100*, and companion volumes on shorts production and app building. |
@@ -105,8 +106,8 @@ python3 -m unittest discover -s tests # 21 tests
 
 I teach programming, IT, and admissions preparation — 13 years in classrooms and, more recently, in asynchronous courses that people finish. Everything I publish is written for a beginner who has a real deadline, which is why the repos above start at installation rather than at architecture.
 
-- **Udemy** — *Claude Code in Practice: From Setup to Daily Automation* (English) and *클로드 코드 완전 입문 — 설치부터 첫 자동화까지* (Korean), both live
-- **Inflearn** — *클로드 코드로 만드는 실전 자동화* (Korean, 5 lectures)
+- **Inflearn** (Korean) — [클로드 코드 완전 입문 — 설치부터 첫 자동화까지](https://www.inflearn.com/course/a-complete-beginners-1?cid=346198&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (5 lectures, 41 min) · [클로드 코드 2탄 — 스킬·서브에이전트로 나만의 AI 팀 만들기](https://www.inflearn.com/course/claude-code-part-2-b?cid=346492&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (5 lectures, 32 min) · [바이브 코딩 1인 서비스 출시](https://www.inflearn.com/course/launching-a-one-pers?cid=346549&utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (9 lectures, 67 min — landed 2027-01-02)
+- **Udemy** — [Claude Code in Practice: From Setup to Daily Automation](https://www.udemy.com/course/claude-code-in-practice/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (English, 5 lectures) · [클로드 코드 완전 입문](https://www.udemy.com/course/claude-code-beginner-automation/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (Korean, 5 lectures) · [클로드 코드 2탄](https://www.udemy.com/course/claude-code-skills-subagents/?utm_source=github&utm_medium=profile_readme&utm_campaign=course_hub_0102) (Korean, 5 lectures)
 - **Claude Code master class** — 17 chapters, quizzes, a playground, and a certificate path ([repo](https://github.com/lsszz2100/claude-code-master-class))
 - **AI security** — VibeHacking, used as lecture material and as a wargame ([repo](https://github.com/lsszz2100/VibeHacking))
 - **Agent Skills** — skilltrigger for trigger-rate evals and skillweight for context weight ([repos](https://github.com/lsszz2100/skilltrigger))
