@@ -25,15 +25,19 @@
 
 ## New · January 2027
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — does your Agent Skill actually fire? `skilltrigger` sends labelled queries to your agent, counts how often the skill was invoked, and reports a trigger rate and PASS/FAIL per query — and now `--suggest` adds a word-level description diagnosis: the words a missed query uses that your description never says, the words an unwanted trigger already shares with it, and words repeated across misses. Zero dependencies, 84 tests, CI on Python 3.9–3.13.
+**[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** — the CCAR-F study guide's 50 practice questions are now an interactive quiz that opens in the browser. Practice mode grades each answer on the spot with the explanation and a link to the review chapter; exam mode adds a 2-minute timer per question, flag-for-review, a question palette and one graded submission; the result screen breaks accuracy down by domain and lists every missed question. One self-contained `docs/quiz.html` — no install, no network — generated from the Markdown source by `tools/build_quiz.py`, 21 tests.
+
+[**Open the practice quiz →**](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
+python3 tools/build_quiz.py           # rebuild docs/quiz.html + docs/quiz-data.json from Ch.26
+python3 tools/build_quiz.py --check   # fail if committed output is stale
+python3 -m unittest discover -s tests # 21 tests
 ```
 
 | Fresh release | What it does |
 | --- | --- |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | CCAR-F study guide with a 50-question interactive quiz (`docs/quiz.html`, offline): practice mode with instant explanations, timed exam mode with flags and a question palette, per-domain accuracy report and a wrong-answer notebook. Generated from the Markdown bank by `tools/build_quiz.py`, 21 tests. |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Context weight for Agent Skills: spec check, startup / body / reference token estimates (`Refs`), description and body overlap, unreferenced-file check, a baseline snapshot gate (`--baseline`, `--max-growth`), and a SARIF 2.1.0 report for GitHub code scanning (`--sarif`). Zero dependencies, 117 tests, CI on Python 3.9–3.13. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Trigger-rate evaluation for Agent Skills. Zero dependencies, 84 tests, CI on Python 3.9–3.13; `--jobs N` parallel runs, `--save`/`--compare` baselines, CI outputs (`--md` Markdown report, `--badge` shields.io endpoint badge), and `--suggest` description diagnosis (words missing from misses, shared words behind unwanted triggers, words repeated across misses). |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | One command → a sourced Korean market-research brief (Markdown + optional MP3 narration) from You.com Search, Nimble Search/Extract and Murf TTS. Extractive, so no citation is invented; `--max-per-domain`, `--exclude-domain` and `--diff` manifest comparison. 38 tests. |
@@ -50,6 +54,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 
 | | |
 | --- | --- |
+| **Claude-architect-Certification · practice quiz** | The 50 Ch.26 questions as an interactive quiz (`docs/quiz.html`, single file, offline): practice mode with instant explanation and chapter link, exam mode with a 2-minute-per-question timer, review flags and a question palette, per-domain accuracy report against the 720 pass mark, wrong-answer notebook and resume. `tools/build_quiz.py` builds it from the Markdown bank (`--check` guards drift); 21 tests. |
 | **skilltrigger v0.5.0** | Description diagnosis with `--suggest`: for each missed trigger the query words the description never says (`missing: repo`), for each unwanted trigger the words the description already shares (where a boundary belongs), and words repeated across two or more misses. The same `### Description diagnosis` section lands in `--md` and a `suggestions` object in the JSON report. 84 tests, CI green on Python 3.9–3.13. |
 | **skillweight v0.4.0** | `--sarif FILE` writes a SARIF 2.1.0 log for GitHub code scanning: one result per finding (`ruleId`, level, message, `SKILL.md` path) and a rules block limited to the codes the scan reported; `--sarif -` prints it to stdout. 117 tests, CI green on Python 3.9–3.13. |
 | **nunchi-agent · JSON export** | `GET /export.json` returns the dashboard's filtered, sorted rows as structured JSON — `exported_at`, `count`, `total`, active `filters`, and per-run decision, deadline (after a detected extension), approval status and quote counts. 75 tests. |
@@ -79,7 +84,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | Windows studio that turns one topic line into a finished Korean 9:16 short — script, voice-over, scene images, subtitles and BGM, then uploads on a schedule. Runs on free engines with no API keys. The project library filters by status (done · scheduled · published) and length, summarizes the visible list and exports CSV; CI runs 462 feature checks. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | 100-step curriculum for Claude Code, from first install to context engineering and agent harnesses. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | Hands-on Codex guide built for people who have never opened a terminal. |
-| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Study guide and practice set for the Claude architect certification. |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Study guide and practice set for the Claude architect certification, with a 50-question interactive quiz web app ([open](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)). |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | AI presentation studio for Korean decks — researched slides, speaker scripts, 216 themes, PPTX/PDF/HTML/MP4 export. |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI browser: page reading, summarisation, and side-by-side answers. |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | Automation recipes for n8n, written for non-developers. |

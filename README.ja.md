@@ -25,15 +25,19 @@
 
 ## 新着 · 2027年1月
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — あなたの Agent Skill は本当に発火しているのか。`skilltrigger` はラベル付きのクエリをエージェントに投げ、スキルが何回呼ばれたかを数え、クエリごとの発火率と PASS/FAIL を返します。いまは `--suggest` が単語単位の説明診断を加えます — 発火しなかったクエリが使うのに説明にない単語、誤って発火したクエリがすでに説明と共有する単語、複数のクエリで繰り返された単語です。依存なし、テスト 84 件、Python 3.9–3.13 の CI。
+**[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** — CCAR-F 学習ガイドの練習問題 50 問が、ブラウザですぐ開けるインタラクティブなクイズになりました。練習モードは回答したその場で正解・解説と復習チャプターのリンクを表示し、試験モードは 1 問 2 分のタイマー、見直しフラグ、問題パレット、一括採点を加えます。結果画面はドメイン別の正答率と間違えた問題をまとめます。インストールもネットワークも不要な単一ファイル `docs/quiz.html` を Markdown 原本から `tools/build_quiz.py` で生成し、テスト 21 件で検証します。
+
+[**練習クイズを開く →**](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
+python3 tools/build_quiz.py           # rebuild docs/quiz.html + docs/quiz-data.json from Ch.26
+python3 tools/build_quiz.py --check   # fail if committed output is stale
+python3 -m unittest discover -s tests # 21 tests
 ```
 
 | 新しいリリース | 内容 |
 | --- | --- |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | CCAR-F 学習ガイドと 50 問のインタラクティブクイズ（`docs/quiz.html`、オフライン）：即時解説の練習モード、タイマー・見直しフラグ・問題パレット付きの試験モード、ドメイン別正答率、間違いノート。Markdown 原本から `tools/build_quiz.py` で生成、テスト 21 件。 |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills のコンテキスト重量：仕様チェック、起動・本文・参照トークン推定（`Refs`）、説明と本文の重なりチェック、未参照ファイルのチェック、ベースラインスナップショットのゲート（`--baseline`、`--max-growth`）、GitHub コードスキャン用 SARIF 2.1.0 レポート（`--sarif`）。依存なし、テスト 117 件、Python 3.9–3.13 の CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills のトリガー率評価。依存なし、テスト 84 件、Python 3.9–3.13 の CI。`--jobs N` の並行実行、`--save`・`--compare` の基準比較、CI 出力（`--md` の Markdown レポート、`--badge` の shields.io エンドポイントバッジ）、`--suggest` の説明診断（発火しないクエリにない単語・誤発火クエリと重なる単語・繰り返された単語）。 |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | コマンド 1 行で出典を追跡できる韓国語の市場調査ブリーフ（Markdown＋任意で MP3 ナレーション）を You.com Search・Nimble Search/Extract・Murf TTS で作ります。抽出型なので引用が作り話にならず、`--max-per-domain`・`--exclude-domain`・`--diff` のマニフェスト比較があります。テスト 38 件。 |
@@ -50,6 +54,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 
 | | |
 | --- | --- |
+| **Claude-architect-Certification · 練習クイズ** | Ch.26 の練習問題 50 問をインタラクティブクイズ（`docs/quiz.html`、単一ファイル・オフライン）に：練習モードは即時解説とチャプターリンク、試験モードは 1 問 2 分のタイマー・見直しフラグ・問題パレット、合格ライン 720 点に対するドメイン別正答率、間違いノートと再開。`tools/build_quiz.py` が Markdown 原本から生成（`--check` で最新性を検査）、テスト 21 件。 |
 | **skilltrigger v0.5.0** | `--suggest` の説明診断：発火しなかったクエリには説明に出てこないクエリの単語（`missing: repo`）、誤発火したクエリには説明とすでに共有する単語（境界を書く場所）、2 件以上のクエリで繰り返された単語を示します。同じ内容が `--md` の `### Description diagnosis` 節と JSON レポートの `suggestions` オブジェクトに入ります。テスト 84 件、Python 3.9–3.13 の CI 合格。 |
 | **skillweight v0.4.0** | `--sarif FILE` が GitHub コードスキャン用の SARIF 2.1.0 ログを書き出します：指摘ごとに結果 1 件（`ruleId`、レベル、メッセージ、`SKILL.md` のパス）、ルール一覧は走査で見つかったコードのみ。`--sarif -` は標準出力。テスト 117 件、Python 3.9–3.13 の CI 合格。 |
 | **nunchi-agent · JSON エクスポート** | `GET /export.json` がダッシュボードのフィルター・並び順の結果を構造化 JSON で返します — `exported_at`、`count`、`total`、適用した `filters`、記録ごとの判定・締切（延長検出を反映）・承認状態・引用数。テスト 75 件。 |
@@ -79,7 +84,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | お題 1 行から韓国語 9:16 ショートを完成させる Windows スタジオ — 台本、音声、場面画像、字幕、BGM、予約投稿まで。無料エンジンで API キー不要。プロジェクトライブラリは状態（完了・予約・公開済み）と長さで絞り込み、件数と合計時間の要約と CSV 書き出しに対応。CI が機能テスト 462 項目を実行します。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code の 100 ステップ課程 — 初回インストールからコンテキストエンジニアリングとエージェントハーネスまで。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | ターミナルを一度も開いたことのない人のための Codex 実習ガイド。 |
-| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 認定試験のガイドと練習問題。 |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 認定試験のガイドと練習問題、50 問のインタラクティブクイズ付き（[開く](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)）。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 韓国語デッキのための AI プレゼンテーションスタジオ — 調査済みスライド、発表原稿、216 テーマ、PPTX/PDF/HTML/MP4 書き出し。 |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI ブラウザ：ページ読解、要約、並べて比べる回答。 |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 非開発者のための n8n 自動化レシピ。 |

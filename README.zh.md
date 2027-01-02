@@ -25,15 +25,19 @@
 
 ## 新动态 · 2027 年 1 月
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — 你的 Agent Skill 真的被触发了吗？`skilltrigger` 把带标签的查询发给智能体，统计技能被调用的次数，并按查询给出触发率与 PASS/FAIL；现在 `--suggest` 还加上逐词的描述诊断：漏触发的查询用了而描述从未写到的词、误触发的查询已经与描述共享的词，以及在多条查询中重复的词。无依赖，84 项测试，Python 3.9–3.13 CI。
+**[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** — CCAR-F 学习指南的 50 道练习题现在变成了可直接在浏览器打开的互动测验。练习模式选中后立即显示答案、解析和复习章节链接；考试模式增加每题 2 分钟计时、标记复查、题目面板和统一提交评分；结果页按领域汇总正确率并列出所有错题。单个自包含的 `docs/quiz.html`（无需安装、无需联网）由 `tools/build_quiz.py` 从 Markdown 原文生成，21 项测试验证。
+
+[**打开练习测验 →**](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
+python3 tools/build_quiz.py           # rebuild docs/quiz.html + docs/quiz-data.json from Ch.26
+python3 tools/build_quiz.py --check   # fail if committed output is stale
+python3 -m unittest discover -s tests # 21 tests
 ```
 
 | 最新发布 | 功能 |
 | --- | --- |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | CCAR-F 学习指南与 50 题互动测验（`docs/quiz.html`，离线）：即时解析的练习模式，带计时、标记复查与题目面板的考试模式，按领域的正确率和错题本。由 `tools/build_quiz.py` 从 Markdown 原文生成，21 项测试。 |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 上下文重量：规范检查、启动·正文·引用 token 估算（`Refs`）、描述与正文重叠检查、未引用文件检查，基线快照关卡（`--baseline`、`--max-growth`），以及 GitHub 代码扫描用的 SARIF 2.1.0 报告（`--sarif`）。无依赖，117 项测试，Python 3.9–3.13 CI。 |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 触发率评估。无依赖，84 项测试，Python 3.9–3.13 CI。`--jobs N` 并行运行、`--save`、`--compare` 基准比较，CI 输出（`--md` Markdown 报告、`--badge` shields.io endpoint 徽章），以及 `--suggest` 描述诊断（漏触发里缺的词、误导误触发的共享词、重复出现的词）。 |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | 一条命令生成有出处的韩语市场调研简报（Markdown，可选 MP3 语音）——由 You.com Search、Nimble Search/Extract 与 Murf TTS 驱动。抽取式，不会编造引用；支持 `--max-per-domain`、`--exclude-domain` 与 `--diff` 清单比较。38 项测试。 |
@@ -50,6 +54,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 
 | | |
 | --- | --- |
+| **Claude-architect-Certification · 练习测验** | 把 Ch.26 的 50 道练习题做成互动测验（`docs/quiz.html`，单文件、离线）：练习模式即时显示解析与章节链接，考试模式含每题 2 分钟计时、标记复查与题目面板，按 720 分合格线的领域正确率，错题本与继续作答。`tools/build_quiz.py` 由 Markdown 原文生成（`--check` 检查是否过期），21 项测试。 |
 | **skilltrigger v0.5.0** | 用 `--suggest` 做描述诊断：漏触发的查询列出描述从未写到的查询词（`missing: repo`），误触发的查询列出与描述已经共享的词（该写边界之处），以及跨两条以上查询重复的词。同样内容进入 `--md` 的 `### Description diagnosis` 小节与 JSON 报告的 `suggestions` 对象。84 项测试，Python 3.9–3.13 CI 通过。 |
 | **skillweight v0.4.0** | `--sarif FILE` 写出 GitHub 代码扫描用的 SARIF 2.1.0 日志：每条发现一条结果（`ruleId`、级别、消息、`SKILL.md` 路径），规则列表只含本次扫描出现的代码；`--sarif -` 输出到 stdout。117 项测试，Python 3.9–3.13 CI 通过。 |
 | **nunchi-agent · JSON 导出** | `GET /export.json` 把仪表盘筛选、排序后的结果以结构化 JSON 返回——`exported_at`、`count`、`total`、当前 `filters`，以及每条记录的决定、截止日期（已反映延期检测）、审批状态与引用数。75 项测试。 |
@@ -79,7 +84,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | 一行主题生成韩语 9:16 短视频的 Windows 工作室 — 脚本、配音、场景图、字幕、BGM、定时上传。免费引擎，无需 API 密钥。项目库支持按状态（已完成 · 已预约 · 已发布）与时长筛选、汇总与 CSV 导出；CI 在 Node 20/22 上运行 462 项功能测试。 |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code 100 步课程，从首次安装到上下文工程与 agent 框架。 |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 写给从未打开过终端的人的 Codex 实战指南。 |
-| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 认证考试指南与练习题。 |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 认证考试指南与练习题，附 50 题互动测验（[打开](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)）。 |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 面向韩语演示文稿的 AI 工作室 — 调研过的幻灯片、演讲脚本、216 套主题、PPTX/PDF/HTML/MP4 导出。 |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI 浏览器：读页面、做摘要、并排给出答案。 |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 写给非开发者的 n8n 自动化配方。 |

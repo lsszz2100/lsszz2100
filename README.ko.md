@@ -25,15 +25,19 @@
 
 ## 새 소식 · 2027년 1월
 
-**[skilltrigger](https://github.com/lsszz2100/skilltrigger)** — 내 Agent Skill은 정말 켜지고 있을까요? `skilltrigger`는 라벨을 붙인 질의를 에이전트에 보내 스킬이 몇 번 켜졌는지 세고 질의별 트리거율과 PASS/FAIL을 보여 줍니다. 이제 `--suggest`가 단어 단위 설명 진단을 더합니다. 못 켜진 질의가 쓰지만 설명에는 없는 단어, 엉뚱하게 켜진 질의가 설명과 이미 겹치는 단어, 여러 질의에서 반복된 단어를 짚어 줍니다. 의존성 없음, 테스트 84개, Python 3.9–3.13 CI.
+**[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** — CCAR-F 학습서의 연습 문제 50선이 브라우저에서 바로 여는 인터랙티브 퀴즈가 되었습니다. 연습 모드는 답을 고르는 즉시 정답·해설과 복습 챕터 링크를 보여 주고, 시험 모드는 문항당 2분 타이머·검토 표시·문제 번호판·일괄 제출 채점을 더합니다. 결과 화면은 도메인별 정답률과 틀린 문제를 정리합니다. 설치·네트워크 없이 도는 파일 하나 `docs/quiz.html`을 Markdown 원본에서 `tools/build_quiz.py`로 만들고, 테스트 21개로 검증합니다.
+
+[**연습 퀴즈 열기 →**](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)
 
 ```bash
-pipx install git+https://github.com/lsszz2100/skilltrigger
-skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
+python3 tools/build_quiz.py           # rebuild docs/quiz.html + docs/quiz-data.json from Ch.26
+python3 tools/build_quiz.py --check   # fail if committed output is stale
+python3 -m unittest discover -s tests # 21 tests
 ```
 
 | 최신 릴리스 | 무엇을 하나요 |
 | --- | --- |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | CCAR-F 학습서와 50문항 인터랙티브 퀴즈(`docs/quiz.html`, 오프라인): 즉시 해설이 나오는 연습 모드, 타이머·검토 표시·번호판이 있는 시험 모드, 도메인별 정답률, 오답 노트. Markdown 원본에서 `tools/build_quiz.py`로 생성, 테스트 21개. |
 | **[skillweight](https://github.com/lsszz2100/skillweight)** | Agent Skills 컨텍스트 무게: 규격 검사, 시작·본문·참조 토큰 추정(`Refs`), 설명·본문 겹침 검사, 미참조 파일 검사, 기준선 스냅샷 관문(`--baseline`, `--max-growth`), GitHub 코드 스캐닝용 SARIF 2.1.0 보고서(`--sarif`). 의존성 없음, 테스트 117개, Python 3.9–3.13 CI. |
 | **[skilltrigger](https://github.com/lsszz2100/skilltrigger)** | Agent Skills 트리거율 평가. 의존성 없음, 테스트 84개, Python 3.9–3.13 CI. `--jobs N` 병렬 실행, `--save`·`--compare` 기준선 비교, CI 출력(`--md` 마크다운 보고서, `--badge` shields.io 엔드포인트 배지), `--suggest` 설명 진단(못 켜진 질의에 빠진 단어·엉뚱하게 켜진 질의와 겹친 단어·반복 단어). |
 | **[research-brief-kit](https://github.com/lsszz2100/research-brief-kit)** | 명령 하나로 출처를 추적할 수 있는 한국어 시장조사 브리핑(Markdown + 선택 MP3 내레이션)을 You.com Search·Nimble Search/Extract·Murf TTS로 만듭니다. 추출형이라 인용이 지어지지 않으며 `--max-per-domain`·`--exclude-domain`·`--diff` 매니페스트 비교가 있습니다. 테스트 38개. |
@@ -50,6 +54,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 
 | | |
 | --- | --- |
+| **Claude-architect-Certification · 연습 퀴즈** | Ch.26 연습 문제 50선을 인터랙티브 퀴즈(`docs/quiz.html`, 단일 파일·오프라인)로: 연습 모드 즉시 해설·챕터 링크, 시험 모드 문항당 2분 타이머·검토 표시·문제 번호판, 합격선 720점 기준 도메인별 정답률, 오답 노트·이어서 풀기. `tools/build_quiz.py`가 Markdown 원본에서 생성(`--check`로 최신성 검사), 테스트 21개. |
 | **skilltrigger v0.5.0** | `--suggest` 설명 진단: 못 켜진 질의에는 설명에 없는 질의 단어(`missing: repo`), 엉뚱하게 켜진 질의에는 설명과 이미 겹치는 단어(경계를 적을 자리), 두 질의 이상에서 반복된 단어를 보여 줍니다. 같은 내용이 `--md`의 `### Description diagnosis` 절과 JSON 보고서 `suggestions` 객체에 들어갑니다. 테스트 84개, Python 3.9–3.13 CI 통과. |
 | **skillweight v0.4.0** | `--sarif FILE`이 GitHub 코드 스캐닝용 SARIF 2.1.0 로그를 씁니다: 발견 사항마다 결과 하나(`ruleId`, 등급, 메시지, `SKILL.md` 경로), 규칙 목록은 이번 스캔에서 나온 코드만. `--sarif -`은 표준 출력. 테스트 117개, Python 3.9–3.13 CI 통과. |
 | **nunchi-agent · JSON 내보내기** | `GET /export.json`이 대시보드의 필터·정렬 결과를 구조화 JSON으로 돌려줍니다 — `exported_at`, `count`, `total`, 적용된 `filters`, 기록마다 판단·마감(연장 감지 반영)·승인 상태·인용 수. 테스트 75개. |
@@ -79,7 +84,7 @@ skilltrigger my-skill --suggest --md "$GITHUB_STEP_SUMMARY" --badge badge.json
 | **[kshorts-studio](https://github.com/lsszz2100/kshorts-studio)** | 77 | 주제 한 줄로 한국어 9:16 쇼츠를 완성하는 Windows 스튜디오 — 대본, 음성, 장면 이미지, 자막, BGM, 예약 업로드까지. 무료 엔진, API 키 불필요. 프로젝트 보관함에서 상태(완료·예약·발행)와 길이로 거르고, 합계 요약과 CSV 내보내기를 지원하며, CI가 기능 시험 462개를 돌립니다. |
 | **[Claude_100](https://github.com/lsszz2100/Claude_100)** | 69 | Claude Code 100단계 커리큘럼 — 첫 설치부터 컨텍스트 엔지니어링과 에이전트 하네스까지. |
 | **[Codex_King](https://github.com/lsszz2100/Codex_King)** | 52 | 터미널을 한 번도 열어 본 적 없는 사람을 위한 Codex 실습 가이드. |
-| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 인증시험 가이드와 연습 문제. |
+| **[Claude-architect-Certification](https://github.com/lsszz2100/Claude-architect-Certification)** | 44 | Claude architect 인증시험 가이드와 연습 문제, 50문항 인터랙티브 퀴즈 웹앱([열기](https://lsszz2100.github.io/Claude-architect-Certification/quiz.html)). |
 | **[gyeol](https://github.com/lsszz2100/gyeol)** | 22 | 한국어 덱을 위한 AI 프레젠테이션 스튜디오 — 조사된 슬라이드, 발표 스크립트, 216테마, PPTX/PDF/HTML/MP4 내보내기. |
 | **[Nuri](https://github.com/lsszz2100/Nuri)** | 18 | AI 브라우저: 페이지 읽기, 요약, 나란히 비교하는 답변. |
 | **[n8n_Auto_Guide](https://github.com/lsszz2100/n8n_Auto_Guide)** | 17 | 비개발자를 위한 n8n 자동화 레시피. |
